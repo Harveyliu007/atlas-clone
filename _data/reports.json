@@ -2249,6 +2249,21 @@
         "en": "20261128-en.html"
       },
       "file": "20261128.html"
+    },
+    {
+      "dateISO": "2026-11-29",
+      "kind": "weekly",
+      "titleZh": "极端恐惧中的暴力反弹：流动性幻象与加密崩塌",
+      "tagsZh": "WEEKLY BRIEF · NOV 29 · EXTREME FEAR · CRYPTO CRASH · HORMUZ RISK",
+      "titleEn": "Violent Rebound in Extreme Fear: Liquidity Illusion and Crypto Collapse",
+      "tagsEn": "WEEKLY BRIEF · NOV 29 · EXTREME FEAR · CRYPTO CRASH · HORMUZ RISK",
+      "weekdayZh": "周日",
+      "weekdayEn": "Sun",
+      "links": {
+        "zh": "weekly-20261129-zh.html",
+        "en": "weekly-20261129-en.html"
+      },
+      "file": "weekly-20261129.html"
     }
   ]
 }

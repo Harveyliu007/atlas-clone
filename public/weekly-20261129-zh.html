@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>极端恐惧中的暴力反弹：流动性幻象与加密崩塌</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  fontSize: { 'xs': ['0.875rem', { lineHeight: '1.4' }], 'sm': ['1rem', { lineHeight: '1.6' }], 'base': ['1.125rem', { lineHeight: '1.7' }], 'lg': ['1.375rem', { lineHeight: '1.5' }], 'xl': ['1.5rem', { lineHeight: '1.4' }], '2xl': ['1.75rem', { lineHeight: '1.3' }], '3xl': ['2rem', { lineHeight: '1.3' }] },
+  maxWidth: { '4xl': '80rem', '5xl': '80rem', '6xl': '80rem', '7xl': '80rem' },
+} } }
+</script>
+<style>html { font-size: 15px !important; }
+body { font-size: 0.9375rem !important; line-height: 1.5 !important; overflow-x: hidden !important; }
+.max-w-7xl, .max-w-6xl, .max-w-5xl, .max-w-4xl { max-width: 100% !important; padding-left: 12px !important; padding-right: 12px !important; }
+.max-w-3xl, .max-w-2xl { max-width: 100% !important; }
+.text-xs { font-size: 0.6875rem !important; line-height: 1.3 !important; }
+.text-sm { font-size: 0.8125rem !important; line-height: 1.4 !important; }
+.text-base { font-size: 0.9375rem !important; line-height: 1.5 !important; }
+.text-lg { font-size: 1.0625rem !important; line-height: 1.4 !important; }
+.text-xl { font-size: 1.25rem !important; line-height: 1.3 !important; }
+.text-2xl { font-size: 1.4375rem !important; line-height: 1.2 !important; }
+.text-3xl { font-size: 1.625rem !important; line-height: 1.2 !important; }
+td { font-size: 0.8125rem !important; padding: 5px 7px !important; line-height: 1.3 !important; }
+th { font-size: 0.6875rem !important; padding: 5px 7px !important; }
+.tag { font-size: 0.6875rem !important; padding: 2px 6px !important; }
+.scenario-badge { font-size: 0.75rem !important; padding: 3px 8px !important; }
+.text-slate-400 { color: #94a3b8 !important; }
+.text-slate-500 { color: #94a3b8 !important; }
+.text-slate-600 { color: #64748b !important; }
+* { word-break: break-word; overflow-wrap: break-word; }
+.card, .card-danger, .card-gold, .card-blue, .card-green, .card-purple, .card-red, .card-yellow { padding: 10px !important; border-radius: 8px !important; }
+.section-divider { margin: 1rem 0 !important; }
+.progress-bar { height: 4px !important; }
+@media (min-width: 768px) {
+  html { font-size: 18px !important; }
+  body { font-size: 1.125rem !important; line-height: 1.7 !important; }
+  .max-w-7xl, .max-w-6xl, .max-w-5xl, .max-w-4xl { max-width: 80rem !important; padding-left: 0 !important; padding-right: 0 !important; }
+  .max-w-3xl { max-width: 72rem !important; }
+  .max-w-2xl { max-width: 64rem !important; }
+  .text-xs { font-size: 0.875rem !important; line-height: 1.4 !important; }
+  .text-sm { font-size: 1rem !important; line-height: 1.6 !important; }
+  .text-base { font-size: 1.125rem !important; line-height: 1.7 !important; }
+  .text-lg { font-size: 1.375rem !important; line-height: 1.5 !important; }
+  .text-xl { font-size: 1.5rem !important; line-height: 1.4 !important; }
+  .text-2xl { font-size: 1.75rem !important; line-height: 1.3 !important; }
+  .text-3xl { font-size: 2rem !important; line-height: 1.3 !important; }
+  td { font-size: 0.875rem !important; padding: 6px 10px !important; }
+  th { font-size: 0.75rem !important; padding: 6px 10px !important; }
+  .tag { font-size: 0.75rem !important; padding: 2px 8px !important; }
+  .scenario-badge { font-size: 0.875rem !important; padding: 4px 10px !important; }
+}
+@media (max-width: 767px) {
+  .overflow-x-auto { overflow-x: auto !important; -webkit-overflow-scrolling: touch; }
+  .overflow-x-auto table { min-width: 420px; }
+}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background-color: #030712; color: #f9fafb; }
+.hero-gradient { background: radial-gradient(ellipse at top, rgba(16, 185, 129, 0.15) 0%, rgba(3, 7, 18, 1) 70%); }
+.card-gradient { background: linear-gradient(135deg, rgba(30,41,59,0.8), rgba(15,23,42,0.9)); }
+.card-red { background: rgba(239,68,68,0.08); }
+.card-gold { background: rgba(234,179,8,0.08); }
+.card-blue { background: rgba(59,130,246,0.08); }
+.card-green { background: rgba(34,197,94,0.08); }
+.card-purple { background: rgba(168,85,247,0.08); }
+.signal-buy { background: rgba(34,197,94,0.08); border: 1px solid rgba(34,197,94,0.3); }
+.signal-sell { background: rgba(239,68,68,0.08); border: 1px solid rgba(239,68,68,0.3); }
+.signal-watch { background: rgba(234,179,8,0.08); border: 1px solid rgba(234,179,8,0.3); }
+.signal-hedge { background: rgba(168,85,247,0.08); border: 1px solid rgba(168,85,247,0.3); }
+.progress-bar { border-radius: 2px; overflow: hidden; background: rgba(255,255,255,0.1); }
+.progress-fill { height: 100%; border-radius: 2px; }
+@keyframes pulse-dot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(0.8); } }
+.live-dot { animation: pulse-dot 2s infinite ease-in-out; }</style>
+</head>
+<body class="min-h-screen" style="background-color:#030712;color:#f9fafb;">
+<nav class="border-b border-white/5 bg-black/50 backdrop-blur-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <span class="text-xl font-black text-white">ATLAS.</span>
+      <span class="hidden md:inline-block px-2 py-0.5 rounded-full bg-white/10 text-sm font-semibold tracking-widest uppercase text-gray-300 border border-white/10">World Live</span>
+    </div>
+    <div class="flex items-center gap-4 text-sm font-medium text-gray-400">
+      <a href="./" class="hover:text-white transition-colors">🏠 首页</a>
+      <a href="./archive.html" class="hover:text-white transition-colors">📚 历史报告</a>
+      <div class="hidden sm:flex items-center">
+        <span class="inline-block w-2 h-2 rounded-full bg-green-500 live-dot mr-2"></span>
+        <span>引擎运行中</span>
+      </div>
+    </div>
+  </div>
+</nav>
+<main class="max-w-5xl mx-auto px-4 py-8 relative">
+<div class="card-gradient rounded-xl p-4 mb-6 border border-white/10">
+<div class="flex flex-wrap gap-3 text-sm">
+<div class="flex items-center gap-2"><span class="text-slate-400">SPY</span> <span class="text-white font-bold">728.32</span> <span class="text-green-400">7.16</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">QQQ</span> <span class="text-white font-bold">650.99</span> <span class="text-green-400">5.98</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">DIA</span> <span class="text-white font-bold">507.6</span> <span class="text-green-400">7.01</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">^VIX</span> <span class="text-white font-bold">23.81</span> <span class="text-green-400">45.63</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">^TNX</span> <span class="text-white font-bold">4.936</span> <span class="text-green-400">23.46</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">GC=F</span> <span class="text-white font-bold">3668.5</span> <span class="text-red-400">-11.92</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">CL=F</span> <span class="text-white font-bold">83.08</span> <span class="text-green-400">41.65</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">DX-Y.NYB</span> <span class="text-white font-bold">104.035</span> <span class="text-green-400">4.45</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">BTC-USD</span> <span class="text-white font-bold">59257.35</span> <span class="text-red-400">-34.78</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">ETH-USD</span> <span class="text-white font-bold">1642.99</span> <span class="text-red-400">-45.08</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">FEAR_GREED</span> <span class="text-white font-bold">11</span> <span class="text-red-400">0</span></div>
+</div>
+</div>
+<div class="mb-6">
+<h1 class="text-3xl font-black text-white mb-2">☀️ 极端恐惧中的暴力反弹：流动性幻象与加密崩塌 · 2026年11月29日</h1>
+<p class="text-slate-400 text-sm"> · 生成时间 2026/11/29 02:48:26</p>
+</div>
+<div class="card-red rounded-xl p-5 mb-6 border border-red-500/40">
+<h2 class="text-xl font-bold text-red-400 mb-3">🚨 红色警报</h2>
+<div class="space-y-3">
+<div class="flex gap-3"><span class="tag bg-red-500/20 text-red-300 text-xs shrink-0">加密流动性危机</span><div><p class="text-white font-semibold">BTC单日-34.8%、ETH-45.1%，24小时10万人爆仓超4亿美元</p><p class="text-slate-400 text-sm mt-1">比特币跌破6万美元、以太坊失守1700美元，CoinGlass数据显示24小时全网爆仓超4亿美元、约10万人被强平（Bing News/东方财富）。特朗普家族关联World Liberty Financial代币单日跌超50%并归咎Binance（CNBC），Tether被曝俄罗斯亿万富翁秘密持股（FT），稳定币信任链承压。加密与美股走势背离，风险传染路径值得警惕。</p><p class="text-slate-500 text-xs mt-1">CNBC / FT / Bing News（东方财富、CoinGlass）</p></div></div>
+<div class="flex gap-3"><span class="tag bg-orange-500/20 text-orange-300 text-xs shrink-0">地缘·霍尔木兹</span><div><p class="text-white font-semibold">伊朗两月内对至少6艘船只“二次打击”，霍尔木兹通行威慑升级</p><p class="text-slate-400 text-sm mt-1">FT报道伊朗对同一批船只重复袭击以威慑霍尔木兹海峡航运，美中央司令部否认航母被击中及通行费说法（CNBC）。胡塞袭击沙特最大炼厂、利比亚管道重启多空交织，WTI本周先抑后扬收涨，布伦特录得11月首次周涨约3%（汇通财经）。油价单日+41.65%的极端读数反映地缘溢价剧烈重估，供应链通胀风险回摆。</p><p class="text-slate-500 text-xs mt-1">FT / CNBC / 汇通财经</p></div></div>
+<div class="flex gap-3"><span class="tag bg-purple-500/20 text-purple-300 text-xs shrink-0">利率·估值</span><div><p class="text-white font-semibold">10Y美债收益率跳升至4.936%，美元指数104上方，黄金单日-11.9%</p><p class="text-slate-400 text-sm mt-1">长端利率与美元同步走强，美元指数RSI 69逼近超买，欧元跌至1.0939（-5.71%）。黄金期货单日重挫11.92%至3668.5美元、RSI 29超卖，瑞银认为白银超跌、2027年反弹或超黄金（Bing News）。实际利率上行正在同时挤压无息资产与高久期成长股，估值分母端压力未解。</p><p class="text-slate-500 text-xs mt-1">Yahoo Finance行情 / Bing News（瑞银报告）</p></div></div>
+</div>
+</div>
+<div class="section-divider"></div>
+<h2 class="text-2xl font-black text-white mb-4 flex items-center gap-2">📰 第一部分 · 全球大事记</h2>
+<div class="space-y-3">
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">01</span><div><h3 class="font-bold text-white">中国打造全国绿电实时交易市场</h3><p class="text-slate-400 text-sm mt-1">FT报道北京正建设国家级市场以实时交易光伏与风电电量、压降煤炭消费。这是中国电力定价机制市场化的关键一步，将重塑新能源运营商盈利模型与煤电调峰价值，并为绿证与碳市场联动提供基础设施。</p><p class="text-slate-500 text-xs mt-1">Financial Times</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">02</span><div><h3 class="font-bold text-white">美国黑五消费同比+5.8%，科技品类领跑</h3><p class="text-slate-400 text-sm mt-1">NYT援引万事达卡首席经济学家称，今年黑五线上与线下销售双双增长5.8%，“消费者确实在外面购物”。CNBC指出通胀环境下消费者更追求性价比，零售商对假日季保持乐观，消费韧性对衰退叙事构成反证。</p><p class="text-slate-500 text-xs mt-1">NYT / CNBC</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">03</span><div><h3 class="font-bold text-white">World Liberty Financial代币暴跌逾50%，归咎Binance</h3><p class="text-slate-400 text-sm mt-1">CNBC报道与特朗普家族关联的WLFI代币过去一日市值腰斩，项目方将矛头指向Binance。事件叠加加密市场整体崩塌，政治关联代币的治理与流动性风险被重新定价。</p><p class="text-slate-500 text-xs mt-1">CNBC</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">04</span><div><h3 class="font-bold text-white">内塔尼亚胡提议由艾森科特先任总理组建大联合政府</h3><p class="text-slate-400 text-sm mt-1">FT报道以色列大选结果不明朗后，内塔尼亚胡向对手提出折中方案以图延续执政。中东政治重组叠加伊朗战事，区域风险溢价短期难以回落。</p><p class="text-slate-500 text-xs mt-1">Financial Times</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">05</span><div><h3 class="font-bold text-white">Tether被曝俄罗斯亿万富翁秘密持股</h3><p class="text-slate-400 text-sm mt-1">FT调查称鲜为人知的风投家Vitaly Bezrodnykh是这家私人加密巨头的早期投资人。稳定币发行方的股权透明度与合规审查再受质疑，与当日加密抛售形成共振。</p><p class="text-slate-500 text-xs mt-1">Financial Times</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">06</span><div><h3 class="font-bold text-white">AI公司抢租纽约办公空间，曼哈顿写字楼迎2000年以来最强年份</h3><p class="text-slate-400 text-sm mt-1">NYT报道AI热潮推动曼哈顿办公市场创2000年以来最佳年度表现，Perplexity等公司以创意方式争夺空间。商业地产的结构性分化——AI需求 vs 传统办公——进一步加剧。</p><p class="text-slate-500 text-xs mt-1">NYT</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">07</span><div><h3 class="font-bold text-white">黄金白银本周剧烈震荡，瑞银称白银超跌</h3><p class="text-slate-400 text-sm mt-1">Bing News援引瑞银报告称白银已过度下跌、2027年反弹幅度或超黄金；11月27日纽商所2月黄金期货收报3668.50美元/盎司、涨2.91%，3月白银报43.702美元。贵金属从年内高点显著回撤后出现逢低买盘。</p><p class="text-slate-500 text-xs mt-1">Bing News（瑞银、纽商所数据）</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">08</span><div><h3 class="font-bold text-white">伊朗战事或打破原油供应过剩预期</h3><p class="text-slate-400 text-sm mt-1">CNBC指出11月油价因中东出口恢复、市场首次看到战事以来供应过剩而走低，但伊朗冲突升级可能令过剩预期落空。霍尔木兹通行风险成为油价最大的上行尾部。</p><p class="text-slate-500 text-xs mt-1">CNBC</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">09</span><div><h3 class="font-bold text-white">AI数据中心建设潮挤压美国建筑劳动力</h3><p class="text-slate-400 text-sm mt-1">CNBC实地走访德州Abilene，报道AI数据中心建设对当地经济的正反两面影响。算力基建的实物约束（劳动力、电力、土地）正成为AI资本开支叙事的新变量。</p><p class="text-slate-500 text-xs mt-1">CNBC</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">10</span><div><h3 class="font-bold text-white">沙特调整Vision 2030支出节奏</h3><p class="text-slate-400 text-sm mt-1">CNBC报道沙特经济大臣表示正从“不惜代价支出与交付”转向“以合适成本支出与交付”，经济与安全压力下财政纪律收紧。这对油市长期需求叙事与区域资本流动均有含义。</p><p class="text-slate-500 text-xs mt-1">CNBC</p></div></div></div>
+</div>
+<div class="section-divider"></div>
+<h2 class="text-2xl font-black text-white mb-4 flex items-center gap-2">🌡️ 第二部分 · 社交舆情温度计</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
+<div class="card-gradient rounded-xl p-4 border border-white/10"><h3 class="font-bold text-white mb-2">Twitter/X</h3><div class="text-3xl font-black mb-1">22<span class="text-lg text-slate-400">/100</span></div><div class="progress-bar mb-2"><div class="progress-fill" style="width:22%;background:#ef4444;"></div></div><p class="text-slate-400 text-xs">热度：恐慌</p><ul class="space-y-1 mt-3 text-xs text-slate-400"><li>• BTC跌破6万美元引发大规模爆仓截图刷屏，杠杆清算成为主线话题</li><li>• AI交易拥挤度被广泛讨论，英伟达反弹被视为“逃命波”</li><li>• 霍尔木兹二次打击视频疯传，地缘溢价重新定价</li></ul></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><h3 class="font-bold text-white mb-2">Reddit</h3><div class="text-3xl font-black mb-1">28<span class="text-lg text-slate-400">/100</span></div><div class="progress-bar mb-2"><div class="progress-fill" style="width:28%;background:#ef4444;"></div></div><p class="text-slate-400 text-xs">热度：悲观</p><ul class="space-y-1 mt-3 text-xs text-slate-400"><li>• r/wallstreetbets出现大量加密亏损帖，情绪从嘲讽转向认输</li><li>• 黑五消费数据被用来反驳衰退论，但被认为“只是通胀名义值”</li><li>• 现金与短债配置讨论热度上升</li></ul></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><h3 class="font-bold text-white mb-2">雪球/中文社区</h3><div class="text-3xl font-black mb-1">30<span class="text-lg text-slate-400">/100</span></div><div class="progress-bar mb-2"><div class="progress-fill" style="width:30%;background:#ef4444;"></div></div><p class="text-slate-400 text-xs">热度：谨慎</p><ul class="space-y-1 mt-3 text-xs text-slate-400"><li>• 港股单日-12.5%、A股-6.9%引发对流动性的担忧</li><li>• 黄金回调被部分投资者视为配置窗口，瑞银白银观点被转发</li><li>• 原油暴涨被解读为地缘脉冲而非趋势</li></ul></div>
+</div>
+<div class="card-gradient rounded-xl p-4 border border-white/10 mb-4"><h3 class="font-bold text-white mb-2">📊 散户 vs 机构分歧</h3><div class="grid grid-cols-2 gap-4"><div><p class="text-green-400 font-semibold text-sm mb-1">散户观点</p><p class="text-slate-400 text-xs">18</p></div><div><p class="text-orange-400 font-semibold text-sm mb-1">机构观点</p><p class="text-slate-400 text-xs">42</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><h3 class="font-bold text-white mb-2">🔑 核心热词</h3><div class="flex flex-wrap gap-2"><span class="tag bg-yellow-500/20 text-yellow-300">爆仓</span><span class="tag bg-yellow-500/20 text-yellow-300">霍尔木兹</span><span class="tag bg-yellow-500/20 text-yellow-300">极端恐惧</span><span class="tag bg-yellow-500/20 text-yellow-300">AI拥挤度</span><span class="tag bg-yellow-500/20 text-yellow-300">长端利率</span><span class="tag bg-yellow-500/20 text-yellow-300">稳定币信任</span><span class="tag bg-yellow-500/20 text-yellow-300">黑五消费</span><span class="tag bg-yellow-500/20 text-yellow-300">黄金超卖</span></div></div>
+<div class="section-divider"></div>
+<h2 class="text-2xl font-black text-white mb-4 flex items-center gap-2">📡 第三部分 · 大师雷达 · 全资产共识扫描</h2>
+<p class="text-slate-400 text-sm mb-4">基于 50 位投资大师智库框架，结合实时市场数据。以下为情报层分析，零交易建议。</p>
+<div class="overflow-x-auto mb-6"><table class="w-full text-sm border-collapse"><thead><tr class="text-slate-400 border-b border-white/10"><th class="text-left py-2 px-2">资产</th><th class="text-right py-2 px-2">价格</th><th class="text-left py-2 px-2">🐂 多头大师</th><th class="text-left py-2 px-2">🐻 空头大师</th><th class="text-center py-2 px-2">共识强度</th></tr></thead><tbody>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">标普500</td><td class="text-right text-white font-bold">7297.49 </td><td class="text-green-400">巴菲特, 博格, 肯·费雪, 格林布拉特</td><td class="text-red-400">格兰瑟姆, 席勒, 霍华德·马克斯, 伯里</td><td class="text-center">⚡分化 <span class="text-xs text-slate-400">单日+7.1%但20日-5.5%，均线全破后暴力反抽，估值与情绪背离</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">纳指100</td><td class="text-right text-white font-bold">650.99 </td><td class="text-green-400">木头姐, 蔡斯·科尔曼, 查马斯</td><td class="text-red-400">席勒, 格兰瑟姆, 伯里, 艾因霍恩</td><td class="text-center">⚡分化 <span class="text-xs text-slate-400">20日-9%跌幅最深，AI叙事遭遇利率与拥挤度双杀</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">道指</td><td class="text-right text-white font-bold">50774.94 </td><td class="text-green-400">巴菲特, 格林布拉特, 芬克</td><td class="text-red-400">霍华德·马克斯, 希林</td><td class="text-center">✅偏多 <span class="text-xs text-slate-400">价值权重抗跌，20日仅-3%，防御属性相对占优</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">日经225</td><td class="text-right text-white font-bold">58711.11 </td><td class="text-green-400">罗杰斯, 培根, 科恩</td><td class="text-red-400">霍华德·马克斯, 格兰瑟姆</td><td class="text-center">⚡分化 <span class="text-xs text-slate-400">单日+17%极端读数，5日仍-1.2%，波动率失控下的流动性错位</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">恒生指数</td><td class="text-right text-white font-bold">22694.77 </td><td class="text-green-400">罗杰斯, 伊坎, 肯·费雪</td><td class="text-red-400">巴斯, 希林, 艾因霍恩</td><td class="text-center">⚡分化 <span class="text-xs text-slate-400">单日-12.5%、RSI 26超卖，亚洲杠杆风险被重新审视</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">上证指数</td><td class="text-right text-white font-bold">3606.49 </td><td class="text-green-400">罗杰斯, 博格, 格林布拉特</td><td class="text-red-400">巴斯, 索罗斯</td><td class="text-center">✅偏多 <span class="text-xs text-slate-400">20日+0.2%唯一正收益，仍在MA20上方，相对强势</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">10Y美债</td><td class="text-right text-white font-bold">4.936 </td><td class="text-green-400">希林, 格罗斯</td><td class="text-red-400">阿克曼, 冈拉克, 保罗·都铎·琼斯</td><td class="text-center">❌偏空 <span class="text-xs text-slate-400">收益率跳升至4.936%，财政赤字与通胀黏性推升期限溢价</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">美元指数</td><td class="text-right text-white font-bold">104.035 </td><td class="text-green-400">德鲁肯米勒, 科夫纳, 培根</td><td class="text-red-400">罗杰斯, 冈拉克, 亚瑟·海耶斯</td><td class="text-center">✅偏多 <span class="text-xs text-slate-400">三重均线上方、RSI 69，避险与利差双支撑，但逼近超买</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">欧元</td><td class="text-right text-white font-bold">1.0939 </td><td class="text-green-400">培根, 埃里安</td><td class="text-red-400">科夫纳, 德鲁肯米勒, 冈拉克</td><td class="text-center">❌偏空 <span class="text-xs text-slate-400">单日-5.7%破位，RSI 31，欧美利差与能源冲击双重压制</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">黄金</td><td class="text-right text-white font-bold">3668.5 </td><td class="text-green-400">保尔森, 达利欧, 保罗·都铎·琼斯, 冈拉克, 诺沃格拉茨</td><td class="text-red-400">西蒙斯, 阿斯内斯, 塞柯塔</td><td class="text-center">✅偏多 <span class="text-xs text-slate-400">单日-11.9%、RSI 29超卖，央行购金与贬值交易逻辑未破</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">WTI原油</td><td class="text-right text-white font-bold">83.08 </td><td class="text-green-400">科夫纳, 罗杰斯, 查马斯</td><td class="text-red-400">希林, 索罗斯</td><td class="text-center">⚡分化 <span class="text-xs text-slate-400">单日+41.7%地缘脉冲，20日仍-18.6%，供应过剩与断供风险对赌</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">铜</td><td class="text-right text-white font-bold">5.6005 </td><td class="text-green-400">罗杰斯, 芬克, 查马斯</td><td class="text-red-400">格兰瑟姆, 希林</td><td class="text-center">⚡分化 <span class="text-xs text-slate-400">单日+9.7%但20日-16.2%，RSI 29，电气化需求与全球增长担忧拉锯</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">BTC</td><td class="text-right text-white font-bold">59257.35 </td><td class="text-green-400">亚瑟·海耶斯, 帕尔, 比尔·米勒, 诺沃格拉茨</td><td class="text-red-400">伯里, 塔勒布, 格兰瑟姆</td><td class="text-center">⚡分化 <span class="text-xs text-slate-400">单日-34.8%崩塌，杠杆清算主导，长期贬值交易叙事与短期流动性危机并存</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">ETH</td><td class="text-right text-white font-bold">1642.99 </td><td class="text-green-400">伯尼斯克, 纳瓦尔, 木头姐</td><td class="text-red-400">塔勒布, 伯里, 艾因霍恩</td><td class="text-center">❌偏空 <span class="text-xs text-slate-400">单日-45.1%，结算层叙事遭遇信任与流动性双杀</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">VIX</td><td class="text-right text-white font-bold">23.81 </td><td class="text-green-400">塔勒布, 辛格, 伯里</td><td class="text-red-400">西蒙斯, 博格</td><td class="text-center">✅偏多 <span class="text-xs text-slate-400">单日+45.6%但5日-33.7%，波动率脉冲式冲高，尾部保护需求上升</span></td></tr>
+</tbody></table></div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="card-gradient rounded-xl p-4 border border-blue-500/30"><h3 class="font-bold text-blue-400 mb-2">📈 标普500</h3><div class="space-y-2 text-sm"><p class="text-slate-300"><span class="text-blue-400 font-semibold">巴菲特：</span>恐慌提供机会，但只在有安全边际时出手；现金是期权，不是耻辱。</p><p class="text-slate-300"><span class="text-blue-400 font-semibold">格兰瑟姆：</span>长期均值仍高，单日暴力反弹是熊市反抽的典型形态，防御为上。</p><p class="text-slate-300"><span class="text-blue-400 font-semibold">肯·费雪：</span>恐惧贪婪指数11是情绪极值，逆向买入的胜率在12个月维度占优。</p></div></div>
+<div class="card-gradient rounded-xl p-4 border border-blue-500/30"><h3 class="font-bold text-blue-400 mb-2">💻 纳指100</h3><div class="space-y-2 text-sm"><p class="text-slate-300"><span class="text-blue-400 font-semibold">木头姐：</span>AI与基因的指数级增长未被破坏，短期波动是五年维度的噪音。</p><p class="text-slate-300"><span class="text-blue-400 font-semibold">席勒：</span>CAPE高位下长期回报有限，叙事驱动的反弹需要盈利兑现。</p><p class="text-slate-300"><span class="text-blue-400 font-semibold">艾因霍恩：</span>质疑AI资本开支的会计质量与折旧假设，高估值坏故事是空头标的。</p></div></div>
+<div class="card-gradient rounded-xl p-4 border border-red-500/30"><h3 class="font-bold text-red-400 mb-2">🏦 10Y美债</h3><div class="space-y-2 text-sm"><p class="text-slate-300"><span class="text-red-400 font-semibold">阿克曼：</span>通胀时代做空长债，4.9%不是终点，期限溢价将继续补偿财政风险。</p><p class="text-slate-300"><span class="text-red-400 font-semibold">格罗斯：</span>利率周期见顶后长端有配置价值，但需等待财政赤字路径明朗。</p><p class="text-slate-300"><span class="text-red-400 font-semibold">冈拉克：</span>衰退信号与赤字扩张并存，长端利率的波动率本身即是风险。</p></div></div>
+<div class="card-gradient rounded-xl p-4 border border-green-500/30"><h3 class="font-bold text-green-400 mb-2">🥇 黄金</h3><div class="space-y-2 text-sm"><p class="text-slate-300"><span class="text-green-400 font-semibold">保尔森：</span>法币贬值与信用周期拐点未变，回调是加仓机会。</p><p class="text-slate-300"><span class="text-green-400 font-semibold">达利欧：</span>债务货币化稀释法币，全天候组合必须保留黄金。</p><p class="text-slate-300"><span class="text-green-400 font-semibold">西蒙斯：</span>短期均值回归模型显示超卖，但趋势因子仍为负，不追。</p></div></div>
+<div class="card-gradient rounded-xl p-4 border border-purple-500/30"><h3 class="font-bold text-purple-400 mb-2">₿ BTC</h3><div class="space-y-2 text-sm"><p class="text-slate-300"><span class="text-purple-400 font-semibold">亚瑟·海耶斯：</span>法币贬值是终极燃料，杠杆清算后的现货筹码更干净。</p><p class="text-slate-300"><span class="text-purple-400 font-semibold">塔勒布：</span>高杠杆与稳定币信任链是系统性风险温床，崩塌验证反脆弱配置。</p><p class="text-slate-300"><span class="text-purple-400 font-semibold">比尔·米勒：</span>比特币是数字黄金，价格腰斩不改变长期供给刚性。</p></div></div>
+<div class="card-gradient rounded-xl p-4 border border-blue-500/30"><h3 class="font-bold text-blue-400 mb-2">🛢️ WTI原油</h3><div class="space-y-2 text-sm"><p class="text-slate-300"><span class="text-blue-400 font-semibold">科夫纳：</span>地缘政治即交易信号，霍尔木兹风险给出不对称做多赔率。</p><p class="text-slate-300"><span class="text-blue-400 font-semibold">罗杰斯：</span>大宗商品超级周期未结束，实物资产为王。</p><p class="text-slate-300"><span class="text-blue-400 font-semibold">希林：</span>需求端去杠杆将压倒供给冲击，油价反弹是空头机会。</p></div></div>
+</div>
+<div class="section-divider"></div>
+<h2 class="text-2xl font-black text-white mb-4 flex items-center gap-2">⚡ 第四部分 · 大师执行台 · 精选信号</h2>
+<p class="text-slate-400 text-sm mb-4">源自共识矩阵最高共识信号。仅为智库推演，非投资建议。</p>
+<div class="signal-hedge rounded-xl p-5 mb-4"><div class="flex items-center justify-between mb-3"><div class="flex items-center gap-2"><span class="tag bg-purple-500/30 text-purple-300 text-sm font-bold">HEDGE</span><h3 class="font-bold text-white text-lg">🛡️ VIX看涨价差 / 尾部保护</h3></div><span class="text-2xl font-black text-green-400">68<span class="text-sm text-slate-400">/100</span></span></div><div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-4 text-sm"><div><span class="text-slate-400 text-xs">进场区间</span><p class="text-white font-bold">VIX 22–25区间买入12月/1月看涨价差</p></div><div><span class="text-slate-400 text-xs">目标 T1</span><p class="text-green-400 font-bold">32</p></div><div><span class="text-slate-400 text-xs">目标 T2</span><p class="text-green-400 font-bold">40</p></div><div><span class="text-slate-400 text-xs">止损</span><p class="text-red-400 font-bold">VIX回落至18以下止损</p></div></div><div class="grid grid-cols-2 md:grid-cols-3 gap-2 text-xs mb-3"><div><span class="text-slate-400">周期</span> <span class="text-white">4–6周</span></div><div><span class="text-slate-400">大师归因</span> <span class="text-white">塔勒布,辛格,伯里</span></div><div><span class="text-slate-400">共识</span> <span class="text-green-400">✅偏多（尾部保护需求）</span></div></div><div class="space-y-2 text-sm"><p class="text-slate-300"><span class="text-green-400 font-semibold">🧠 逻辑链：</span>恐惧贪婪指数11、VIX单日+45.6%但5日仍-33.7%，波动率脉冲后回落至23.8——保护成本相对便宜。10Y收益率跳升至4.936%、美元104上方、加密崩塌三重压力下，股债相关性转正，传统分散失效。塔勒布的反脆弱组合与辛格的尾部定价框架均指向用低成本期权对冲左尾。</p><p class="text-slate-300"><span class="text-orange-400 font-semibold">⚡ 分歧看点：</span>西蒙斯会指出波动率均值回归的统计优势在卖方；博格认为长期投资者无需对冲。分歧核心是“保护成本 vs 尾部概率”。</p><p class="text-slate-300"><span class="text-blue-400 font-semibold">🎯 触发条件：</span>10Y收益率突破5.0%或霍尔木兹出现实质断供，加仓保护；VIX跌破18则减仓。</p></div></div>
+<div class="signal-buy rounded-xl p-5 mb-4"><div class="flex items-center justify-between mb-3"><div class="flex items-center gap-2"><span class="tag bg-green-500/30 text-green-300 text-sm font-bold">LONG</span><h3 class="font-bold text-white text-lg">🥇 黄金</h3></div><span class="text-2xl font-black text-green-400">62<span class="text-sm text-slate-400">/100</span></span></div><div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-4 text-sm"><div><span class="text-slate-400 text-xs">进场区间</span><p class="text-white font-bold">3600–3700美元/盎司分批建仓</p></div><div><span class="text-slate-400 text-xs">目标 T1</span><p class="text-green-400 font-bold">3950</p></div><div><span class="text-slate-400 text-xs">目标 T2</span><p class="text-green-400 font-bold">4200</p></div><div><span class="text-slate-400 text-xs">止损</span><p class="text-red-400 font-bold">3450美元/盎司</p></div></div><div class="grid grid-cols-2 md:grid-cols-3 gap-2 text-xs mb-3"><div><span class="text-slate-400">周期</span> <span class="text-white">3–6个月</span></div><div><span class="text-slate-400">大师归因</span> <span class="text-white">保尔森,达利欧,保罗·都铎·琼斯,冈拉克</span></div><div><span class="text-slate-400">共识</span> <span class="text-green-400">✅偏多</span></div></div><div class="space-y-2 text-sm"><p class="text-slate-300"><span class="text-green-400 font-semibold">🧠 逻辑链：</span>黄金单日-11.9%至3668.5、RSI 29超卖，但美元走强与长端利率跳升是短期压制而非逻辑破坏。达利欧的债务货币化框架、保尔森的信用周期拐点、保罗·都铎·琼斯的法币贬值对冲三重共振。瑞银亦认为贵金属超跌、2027年反弹可期（Bing News）。</p><p class="text-slate-300"><span class="text-orange-400 font-semibold">⚡ 分歧看点：</span>阿斯内斯与塞柯塔的趋势因子仍为负，动量派认为破位后不宜接刀；分歧在于“超卖反弹”与“趋势反转”的时点。</p><p class="text-slate-300"><span class="text-blue-400 font-semibold">🎯 触发条件：</span>美元指数回落至102下方或实际利率见顶，确认加仓；跌破3450则承认判断错误。</p></div></div>
+<div class="signal-watch rounded-xl p-5 mb-4"><div class="flex items-center justify-between mb-3"><div class="flex items-center gap-2"><span class="tag bg-yellow-500/30 text-yellow-300 text-sm font-bold">WATCH</span><h3 class="font-bold text-white text-lg">₿ BTC</h3></div><span class="text-2xl font-black text-green-400">45<span class="text-sm text-slate-400">/100</span></span></div><div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-4 text-sm"><div><span class="text-slate-400 text-xs">进场区间</span><p class="text-white font-bold">观察56000–60000美元区间能否形成日线止跌结构</p></div><div><span class="text-slate-400 text-xs">目标 T1</span><p class="text-green-400 font-bold">68000</p></div><div><span class="text-slate-400 text-xs">目标 T2</span><p class="text-green-400 font-bold">75000</p></div><div><span class="text-slate-400 text-xs">止损</span><p class="text-red-400 font-bold">52000美元</p></div></div><div class="grid grid-cols-2 md:grid-cols-3 gap-2 text-xs mb-3"><div><span class="text-slate-400">周期</span> <span class="text-white">2–8周（等待确认）</span></div><div><span class="text-slate-400">大师归因</span> <span class="text-white">亚瑟·海耶斯,帕尔,比尔·米勒</span></div><div><span class="text-slate-400">共识</span> <span class="text-green-400">⚡分化</span></div></div><div class="space-y-2 text-sm"><p class="text-slate-300"><span class="text-green-400 font-semibold">🧠 逻辑链：</span>单日-34.8%、24小时10万人爆仓超4亿美元，杠杆清算主导而非基本面。帕尔的“Everything Code”框架认为全球流动性周期未转向，海耶斯视之为贬值交易的洗盘。但稳定币信任链（WLFI、Tether持股）构成新的不确定性，需等待现货企稳。</p><p class="text-slate-300"><span class="text-orange-400 font-semibold">⚡ 分歧看点：</span>塔勒布与伯里认为高杠杆崩塌是系统性风险的开端；纳瓦尔主张不为短期噪音交易。分歧在于“清算完成”与“传染扩散”。</p><p class="text-slate-300"><span class="text-blue-400 font-semibold">🎯 触发条件：</span>日线收盘站稳60000且爆仓量萎缩，转为LONG；跌破52000则放弃。</p></div></div>
+<div class="signal-sell rounded-xl p-5 mb-4"><div class="flex items-center justify-between mb-3"><div class="flex items-center gap-2"><span class="tag bg-red-500/30 text-red-300 text-sm font-bold">SHORT</span><h3 class="font-bold text-white text-lg">🏦 10Y美债（做空久期）</h3></div><span class="text-2xl font-black text-red-400">58<span class="text-sm text-slate-400">/100</span></span></div><div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-4 text-sm"><div><span class="text-slate-400 text-xs">进场区间</span><p class="text-white font-bold">收益率4.85%–4.95%区间做空长端</p></div><div><span class="text-slate-400 text-xs">目标 T1</span><p class="text-green-400 font-bold">5.15%</p></div><div><span class="text-slate-400 text-xs">目标 T2</span><p class="text-green-400 font-bold">5.35%</p></div><div><span class="text-slate-400 text-xs">止损</span><p class="text-red-400 font-bold">收益率回落至4.70%以下</p></div></div><div class="grid grid-cols-2 md:grid-cols-3 gap-2 text-xs mb-3"><div><span class="text-slate-400">周期</span> <span class="text-white">6–10周</span></div><div><span class="text-slate-400">大师归因</span> <span class="text-white">阿克曼,冈拉克,保罗·都铎·琼斯</span></div><div><span class="text-slate-400">共识</span> <span class="text-green-400">❌偏空（收益率上行）</span></div></div><div class="space-y-2 text-sm"><p class="text-slate-300"><span class="text-green-400 font-semibold">🧠 逻辑链：</span>10Y收益率单日跳升23.5%至4.936%，美元同步走强，反映财政赤字与通胀黏性推升期限溢价。阿克曼的通胀时代做空长债、格罗斯对财政赤字推高长端的警告、冈拉克的衰退与赤字并存判断形成合力。黄金暴跌亦暗示实际利率上行主导。</p><p class="text-slate-300"><span class="text-orange-400 font-semibold">⚡ 分歧看点：</span>希林与格罗斯认为去杠杆终将压低长端，债券有配置价值；分歧在于“财政主导”与“衰退主导”的路径。</p><p class="text-slate-300"><span class="text-blue-400 font-semibold">🎯 触发条件：</span>若失业数据大幅恶化或CPI意外下行，止损离场；突破5.15%则加仓。</p></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10 mb-6"><h3 class="font-bold text-white mb-2">💼 持仓建议汇总</h3><div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-sm"><div class="flex items-center gap-2"><span class="tag bg-green-500/20 text-green-300">核心多仓</span><span class="text-white font-bold">45</span><span class="text-slate-400 text-xs">价值与防御权重（道指/上证/黄金超卖分批），回避高久期成长与加密杠杆</span></div><div class="flex items-center gap-2"><span class="tag bg-purple-500/20 text-purple-300">尾部对冲</span><span class="text-white font-bold">25</span><span class="text-slate-400 text-xs">VIX看涨价差 + 长端利率做空 + 原油地缘看涨期权，对冲霍尔木兹与利率双尾</span></div><div class="flex items-center gap-2"><span class="tag bg-blue-500/20 text-blue-300">现金</span><span class="text-white font-bold">30</span><span class="text-slate-400 text-xs">恐惧贪婪指数11但均线全破，保留弹药等待确认信号；现金即期权</span></div></div></div>
+<div class="section-divider"></div>
+<h2 class="text-2xl font-black text-white mb-4 flex items-center gap-2">🔮 第五部分 · 前瞻推演 · 数据日历</h2>
+<div class="card-gradient rounded-xl p-4 border border-white/10 mb-6"><h3 class="font-bold text-white mb-3">📅 本周关键事件日历</h3><table class="w-full text-sm"><thead><tr class="text-slate-400 border-b border-white/10"><th class="text-left py-2 px-2">日期</th><th class="text-left py-2 px-2">事件</th><th class="text-left py-2 px-2">时间</th><th class="text-left py-2 px-2">影响</th></tr></thead><tbody><tr class="border-b border-white/5"><td class="py-2 px-2 text-white">12月1日（周二）</td><td class="text-slate-300">美国11月ISM制造业PMI</td><td class="text-slate-400">23:00</td><td><span class="tag bg-orange-500/20 text-orange-300">高</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">12月2日（周三）</td><td class="text-slate-300">美国11月ADP就业人数</td><td class="text-slate-400">21:15</td><td><span class="tag bg-yellow-500/20 text-yellow-300">中</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">12月3日（周四）</td><td class="text-slate-300">美国11月非农就业报告（延迟发布）</td><td class="text-slate-400">21:30</td><td><span class="tag bg-red-500/20 text-red-300">极高</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">12月4日（周五）</td><td class="text-slate-300">美国11月ISM非制造业PMI / 密歇根消费者信心终值</td><td class="text-slate-400">23:00</td><td><span class="tag bg-orange-500/20 text-orange-300">高</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">本周内</td><td class="text-slate-300">美联储官员密集讲话（利率路径指引）</td><td class="text-slate-400">待定</td><td><span class="tag bg-orange-500/20 text-orange-300">高</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">本周内</td><td class="text-slate-300">OPEC+月度会议 / 霍尔木兹航运动态</td><td class="text-slate-400">待定</td><td><span class="tag bg-red-500/20 text-red-300">极高</span></td></tr>
+</tbody></table></div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6"><div class="card-green rounded-xl p-4 border border-green-500/30"><div class="flex items-center justify-between mb-2"><h3 class="font-bold text-green-400">🐂 牛市场景</h3><span class="scenario-badge bg-green-500/20 text-green-300">概率 25</span></div><p class="text-slate-300 text-sm">非农温和、CPI回落，长端利率见顶回落，美元走弱；黄金超卖反弹领涨，标普站稳MA50，加密在清算后企稳。恐惧贪婪指数从11修复至30上方，风险偏好回归。</p></div><div class="card-blue rounded-xl p-4 border border-blue-500/30"><div class="flex items-center justify-between mb-2"><h3 class="font-bold text-blue-400">📊 基准场景</h3><span class="scenario-badge bg-blue-500/20 text-blue-300">概率 50</span></div><p class="text-slate-300 text-sm">暴力反弹后进入高波动震荡：标普在7000–7400区间反复，长端利率高位盘整，美元维持104附近；黄金在3600–3900筑底，原油地缘溢价与供应过剩拉锯。加密弱势整理，等待流动性信号。</p></div><div class="card-red rounded-xl p-4 border border-red-500/30"><div class="flex items-center justify-between mb-2"><h3 class="font-bold text-red-400">🐻 熊市场景</h3><span class="scenario-badge bg-red-500/20 text-red-300">概率 25</span></div><p class="text-slate-300 text-sm">霍尔木兹实质断供推升油价至100美元上方，通胀预期重燃令10Y突破5.2%，估值分母端再压缩；加密传染至稳定币与信用市场，VIX重回30上方，标普回测6800前低。</p></div></div>
+<div class="card-gradient rounded-xl p-5 border border-white/10 mb-6"><h3 class="font-bold text-white text-lg mb-3">⚖️ 核心判断</h3><div class="space-y-2 text-sm text-slate-300"><p>本周最重要的信息不是标普单日+7.1%的暴力反弹，而是反弹发生在均线全破、RSI仅48、恐惧贪婪指数11的背景下——这是流动性挤压后的技术性反抽，而非趋势修复。20日维度标普-5.5%、纳指-9%，道指仅-3%，价值与成长的裂口在扩大。</p><p>真正的压力来自分母端：10Y收益率跳升至4.936%、美元指数104上方RSI 69、黄金单日-11.9%。实际利率上行同时挤压无息资产与高久期成长股，这是本周资产价格联动的统一解释。加密的崩塌（BTC-34.8%、ETH-45.1%、10万人爆仓）是杠杆清算，但WLFI与Tether的信任链问题提示传染风险不可低估。</p><p>地缘是最大的上行尾部：伊朗对霍尔木兹船只“二次打击”、胡塞袭击沙特炼厂，WTI单日+41.7%的读数虽含流动性错位，但供应过剩预期随时可能被证伪。原油与黄金的跷跷板若逆转，通胀交易将重新主导。</p><p>策略上，我们维持30%现金、25%尾部对冲。恐惧贪婪指数11提供逆向赔率，但均线全破要求等待确认。核心多仓偏向价值与黄金超卖分批，回避加密杠杆与高久期成长。本周非农与OPEC+是场景切换的触发器。</p><p><span class="text-green-400 font-semibold">核心做多：</span>黄金（超卖分批）、道指/价值权重、上证相对强势</p><p><span class="text-red-400 font-semibold">战术做空：</span>10Y美债久期（收益率上行）、ETH及高杠杆加密资产</p><p><span class="text-orange-400 font-semibold">风险对冲：</span>VIX看涨价差、原油地缘看涨期权、美元走强下的欧元空头保护</p><p><span class="text-blue-400 font-semibold">现金配置：</span>30%——现金是期权，等待非农与霍尔木兹的确认信号</p></div></div>
+<div class="text-center text-slate-500 text-xs py-4 border-t border-white/5">
+<p>⚠️ 本报告由 AI 引擎基于公开市场数据与新闻源自动生成；大师视角来自 50 位投资大师智库框架模拟，非本人真实观点。仅为智库推演，不构成投资建议。投资有风险，入市需谨慎。</p>
+<p class="mt-2">Atlas World Live | Intelligence &amp; Signals · 2026年11月29日 · <a href="./index.html" class="text-green-400 hover:text-green-300">Home</a> · <a href="./archive.html" class="text-green-400 hover:text-green-300">Archive</a></p>
+</div>
+</main>
+</body>
+</html>
