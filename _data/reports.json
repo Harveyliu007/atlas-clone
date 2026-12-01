@@ -2264,6 +2264,21 @@
         "en": "weekly-20261129-en.html"
       },
       "file": "weekly-20261129.html"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "kind": "evening",
+      "titleZh": "极端恐慌中的暴力反弹：AI交易裂痕与贬值交易退潮",
+      "tagsZh": "EVENING BRIEF · DEC 1 · EXTREME FEAR · AI TRADE UNWIND · GOLD CRASH · CRYPTO LIQUIDATION",
+      "titleEn": "Violent Rebound Inside Extreme Fear: AI Trade Cracks and the Debasement Unwind",
+      "tagsEn": "EVENING BRIEF · DEC 1 · EXTREME FEAR · AI TRADE UNWIND · GOLD CRASH · CRYPTO LIQUIDATION",
+      "weekdayZh": "周二",
+      "weekdayEn": "Tue",
+      "links": {
+        "zh": "20261201-evening.html",
+        "en": "20261201-evening-en.html"
+      },
+      "file": "20261201-evening.html"
     }
   ]
 }
