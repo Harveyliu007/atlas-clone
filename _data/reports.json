@@ -2279,6 +2279,21 @@
         "en": "20261201-evening-en.html"
       },
       "file": "20261201-evening.html"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "kind": "daily",
+      "titleZh": "极端恐慌中的暴力反弹：AI交易裂痕与地缘溢价重定价",
+      "tagsZh": "MORNING BRIEF · DEC 1 · EXTREME FEAR · AI TRADE UNWIND · OIL SHOCK · DEBASEMENT HEDGE",
+      "titleEn": "Violent Snapback in Extreme Fear: AI Trade Fractures, Geopolitical Premiums Reprice",
+      "tagsEn": "MORNING BRIEF · DEC 1 · EXTREME FEAR · AI TRADE UNWIND · OIL SHOCK · DEBASEMENT HEDGE",
+      "weekdayZh": "周二",
+      "weekdayEn": "Tue",
+      "links": {
+        "zh": "20261201-zh.html",
+        "en": "20261201-en.html"
+      },
+      "file": "20261201.html"
     }
   ]
 }
