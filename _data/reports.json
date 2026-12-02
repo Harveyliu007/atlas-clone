@@ -2309,6 +2309,21 @@
         "en": "20261203-evening-en.html"
       },
       "file": "20261203-evening.html"
+    },
+    {
+      "dateISO": "2026-12-03",
+      "kind": "daily",
+      "titleZh": "巴菲特辞世与流动性再定价：极端恐慌中的错位反弹",
+      "tagsZh": "MORNING BRIEF · DEC 2 · BUFFETT LEGACY · GOLD CRASH · VOL SPIKE · BTC LIQUIDATION",
+      "titleEn": "Buffett's Passing and the Liquidity Repricing: A Dislocated Rally in Extreme Fear",
+      "tagsEn": "MORNING BRIEF · DEC 2 · BUFFETT LEGACY · GOLD CRASH · VOL SPIKE · BTC LIQUIDATION",
+      "weekdayZh": "周四",
+      "weekdayEn": "Thu",
+      "links": {
+        "zh": "20261203-zh.html",
+        "en": "20261203-en.html"
+      },
+      "file": "20261203.html"
     }
   ]
 }
