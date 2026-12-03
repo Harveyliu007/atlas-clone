@@ -2339,6 +2339,21 @@
         "en": "20261204-evening-en.html"
       },
       "file": "20261204-evening.html"
+    },
+    {
+      "dateISO": "2026-12-04",
+      "kind": "daily",
+      "titleZh": "加密信任崩塌 · 美债5%与原油暴涨撕裂风险资产",
+      "tagsZh": "MORNING BRIEF · DEC 3 · CRYPTO QUANTUM SHOCK · 10Y AT 5.08% · OIL SPIKE · EXTREME FEAR",
+      "titleEn": "Crypto Trust Shock, 10Y at 5.08% and an Oil Spike Tear Through Risk Assets",
+      "tagsEn": "MORNING BRIEF · DEC 3 · CRYPTO QUANTUM SHOCK · 10Y AT 5.08% · OIL SPIKE · EXTREME FEAR",
+      "weekdayZh": "周五",
+      "weekdayEn": "Fri",
+      "links": {
+        "zh": "20261204-zh.html",
+        "en": "20261204-en.html"
+      },
+      "file": "20261204.html"
     }
   ]
 }
