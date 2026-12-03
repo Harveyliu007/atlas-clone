@@ -2324,6 +2324,21 @@
         "en": "20261203-en.html"
       },
       "file": "20261203.html"
+    },
+    {
+      "dateISO": "2026-12-04",
+      "kind": "evening",
+      "titleZh": "量子加密冲击波：比特币闪崩、美债破5%、黄金失守3800",
+      "tagsZh": "EVENING BRIEF · DEC 3 · QUANTUM CRYPTO SHOCK · 10Y 5.08% · RISK-OFF ROTATION",
+      "titleEn": "Quantum Encryption Shockwave: Bitcoin Flash Crash, 10Y Breaks 5%, Gold Loses 3,800",
+      "tagsEn": "EVENING BRIEF · DEC 3 · QUANTUM CRYPTO SHOCK · 10Y 5.08% · RISK-OFF ROTATION",
+      "weekdayZh": "周五",
+      "weekdayEn": "Fri",
+      "links": {
+        "zh": "20261204-evening.html",
+        "en": "20261204-evening-en.html"
+      },
+      "file": "20261204-evening.html"
     }
   ]
 }
