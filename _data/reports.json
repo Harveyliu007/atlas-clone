@@ -2369,6 +2369,21 @@
         "en": "20261205-evening-en.html"
       },
       "file": "20261205-evening.html"
+    },
+    {
+      "dateISO": "2026-12-05",
+      "kind": "daily",
+      "titleZh": "量子恐慌撕裂加密，英伟达信任危机点燃波动率",
+      "tagsZh": "MORNING BRIEF · DEC 5 · NVDA CONTROLS CRISIS · BITCOIN QUANTUM CAPITULATION · 10Y 5%",
+      "titleEn": "Quantum Panic Cracks Crypto, Nvidia Trust Crisis Ignites Volatility",
+      "tagsEn": "MORNING BRIEF · DEC 5 · NVDA CONTROLS CRISIS · BITCOIN QUANTUM CAPITULATION · 10Y 5%",
+      "weekdayZh": "周六",
+      "weekdayEn": "Sat",
+      "links": {
+        "zh": "20261205-zh.html",
+        "en": "20261205-en.html"
+      },
+      "file": "20261205.html"
     }
   ]
 }
