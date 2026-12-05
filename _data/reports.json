@@ -2354,6 +2354,21 @@
         "en": "20261204-en.html"
       },
       "file": "20261204.html"
+    },
+    {
+      "dateISO": "2026-12-05",
+      "kind": "evening",
+      "titleZh": "量子恐慌击穿加密资产，油价与美债收益率双重失控",
+      "tagsZh": "EVENING BRIEF · DEC 5 · QUANTUM SHOCK · OIL SPIKE · 10Y 5% · EXTREME FEAR",
+      "titleEn": "Quantum Panic Cracks Crypto, Oil and 10Y Yield Both Unhinged",
+      "tagsEn": "EVENING BRIEF · DEC 5 · QUANTUM SHOCK · OIL SPIKE · 10Y 5% · EXTREME FEAR",
+      "weekdayZh": "周六",
+      "weekdayEn": "Sat",
+      "links": {
+        "zh": "20261205-evening.html",
+        "en": "20261205-evening-en.html"
+      },
+      "file": "20261205-evening.html"
     }
   ]
 }
