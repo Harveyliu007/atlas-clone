@@ -2384,6 +2384,21 @@
         "en": "20261205-en.html"
       },
       "file": "20261205.html"
+    },
+    {
+      "dateISO": "2026-12-06",
+      "kind": "weekly",
+      "titleZh": "量子恐慌与流动性冲击：极端恐惧下的资产再定价",
+      "tagsZh": "WEEKLY BRIEF · DEC 6 · QUANTUM SHOCK · CRYPTO HALVING · HORMUZ RISK",
+      "titleEn": "Quantum Panic and Liquidity Shock: Asset Repricing Under Extreme Fear",
+      "tagsEn": "WEEKLY BRIEF · DEC 6 · QUANTUM SHOCK · CRYPTO HALVING · HORMUZ RISK",
+      "weekdayZh": "周日",
+      "weekdayEn": "Sun",
+      "links": {
+        "zh": "weekly-20261206-zh.html",
+        "en": "weekly-20261206-en.html"
+      },
+      "file": "weekly-20261206.html"
     }
   ]
 }
