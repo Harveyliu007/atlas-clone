@@ -2414,6 +2414,21 @@
         "en": "20261208-evening-en.html"
       },
       "file": "20261208-evening.html"
+    },
+    {
+      "dateISO": "2026-12-08",
+      "kind": "daily",
+      "titleZh": "流动性断层：当10Y破5%遇上BTC腰斩",
+      "tagsZh": "MORNING BRIEF · DEC 8 · 10Y ABOVE 5% · BTC CRASH · VIX SPIKE",
+      "titleEn": "Liquidity Fault Line: 10Y Breaks 5% as BTC Halves",
+      "tagsEn": "MORNING BRIEF · DEC 8 · 10Y ABOVE 5% · BTC CRASH · VIX SPIKE",
+      "weekdayZh": "周二",
+      "weekdayEn": "Tue",
+      "links": {
+        "zh": "20261208-zh.html",
+        "en": "20261208-en.html"
+      },
+      "file": "20261208.html"
     }
   ]
 }
