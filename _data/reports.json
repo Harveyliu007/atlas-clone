@@ -2429,6 +2429,21 @@
         "en": "20261208-en.html"
       },
       "file": "20261208.html"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "kind": "evening",
+      "titleZh": "Atlas 晚报：极端恐慌下的流动性挤压与AI信用裂痕",
+      "tagsZh": "EVENING BRIEF · DEC 9 · EXTREME FEAR · LIQUIDITY SQUEEZE · AI CREDIT STRESS",
+      "titleEn": "Atlas Evening Brief: Liquidity Squeeze and AI Credit Cracks Under Extreme Fear",
+      "tagsEn": "EVENING BRIEF · DEC 9 · EXTREME FEAR · LIQUIDITY SQUEEZE · AI CREDIT STRESS",
+      "weekdayZh": "周三",
+      "weekdayEn": "Wed",
+      "links": {
+        "zh": "20261209-evening.html",
+        "en": "20261209-evening-en.html"
+      },
+      "file": "20261209-evening.html"
     }
   ]
 }
