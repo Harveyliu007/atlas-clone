@@ -2444,6 +2444,21 @@
         "en": "20261209-evening-en.html"
       },
       "file": "20261209-evening.html"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "kind": "daily",
+      "titleZh": "美元破104、BTC腰斩、油价暴冲40%：流动性拐点下的防御切换",
+      "tagsZh": "MORNING BRIEF · DEC 9 · DOLLAR SQUEEZE · BTC CRASH · OIL SPIKE · FED INDEPENDENCE",
+      "titleEn": "Dollar Breaks 104, BTC Halves, Oil Jumps 40%: A Defensive Rotation at the Liquidity Inflection",
+      "tagsEn": "MORNING BRIEF · DEC 9 · DOLLAR SQUEEZE · BTC CRASH · OIL SPIKE · FED INDEPENDENCE",
+      "weekdayZh": "周三",
+      "weekdayEn": "Wed",
+      "links": {
+        "zh": "20261209-zh.html",
+        "en": "20261209-en.html"
+      },
+      "file": "20261209.html"
     }
   ]
 }
