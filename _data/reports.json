@@ -2459,6 +2459,21 @@
         "en": "20261209-en.html"
       },
       "file": "20261209.html"
+    },
+    {
+      "dateISO": "2026-12-10",
+      "kind": "evening",
+      "titleZh": "美联储鹰派加息冲击全球资产，极端恐慌中的错杀与重定价",
+      "tagsZh": "EVENING BRIEF · DEC 10 · FED HAWKISH HIKE · EXTREME FEAR · CRYPTO LIQUIDATION",
+      "titleEn": "Fed's Hawkish Hike Shakes Global Assets: Mispricing and Repricing in Extreme Fear",
+      "tagsEn": "EVENING BRIEF · DEC 10 · FED HAWKISH HIKE · EXTREME FEAR · CRYPTO LIQUIDATION",
+      "weekdayZh": "周四",
+      "weekdayEn": "Thu",
+      "links": {
+        "zh": "20261210-evening.html",
+        "en": "20261210-evening-en.html"
+      },
+      "file": "20261210-evening.html"
     }
   ]
 }
