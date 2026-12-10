@@ -2474,6 +2474,21 @@
         "en": "20261210-evening-en.html"
       },
       "file": "20261210-evening.html"
+    },
+    {
+      "dateISO": "2026-12-10",
+      "kind": "daily",
+      "titleZh": "鹰派加息冲击波：风险资产极端撕裂，VIX飙升与加密闪崩",
+      "tagsZh": "MORNING BRIEF · Dec 10 · FED HIKE · CRYPTO CRASH · VIX SPIKE",
+      "titleEn": "Hawkish Shock: Extreme Dispersion Across Risk Assets, VIX Spike and Crypto Flash Crash",
+      "tagsEn": "MORNING BRIEF · Dec 10 · FED HIKE · CRYPTO CRASH · VIX SPIKE",
+      "weekdayZh": "周四",
+      "weekdayEn": "Thu",
+      "links": {
+        "zh": "20261210-zh.html",
+        "en": "20261210-en.html"
+      },
+      "file": "20261210.html"
     }
   ]
 }
