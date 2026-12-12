@@ -2519,6 +2519,21 @@
         "en": "20261211-en.html"
       },
       "file": "20261211.html"
+    },
+    {
+      "dateISO": "2026-12-12",
+      "kind": "evening",
+      "titleZh": "Atlas 晚报：极端恐慌下的流动性冲击与错杀",
+      "tagsZh": "EVENING BRIEF · DEC 12 · EXTREME FEAR · LIQUIDITY SHOCK · DEBASEMENT HEDGE",
+      "titleEn": "Atlas Evening Brief: Liquidity Shock and Mispricing in Extreme Fear",
+      "tagsEn": "EVENING BRIEF · DEC 12 · EXTREME FEAR · LIQUIDITY SHOCK · DEBASEMENT HEDGE",
+      "weekdayZh": "周六",
+      "weekdayEn": "Sat",
+      "links": {
+        "zh": "20261212-evening.html",
+        "en": "20261212-evening-en.html"
+      },
+      "file": "20261212-evening.html"
     }
   ]
 }
