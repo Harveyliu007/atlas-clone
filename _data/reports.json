@@ -2534,6 +2534,21 @@
         "en": "20261212-evening-en.html"
       },
       "file": "20261212-evening.html"
+    },
+    {
+      "dateISO": "2026-12-12",
+      "kind": "daily",
+      "titleZh": "极端恐慌中的流动性裂变：VIX飙升56%，加密闪崩，美债收益率跳升",
+      "tagsZh": "MORNING BRIEF · DEC 12 · VIX SPIKE · CRYPTO CRASH · YIELD SURGE",
+      "titleEn": "Liquidity Fracture Amid Extreme Fear: VIX +56%, Crypto Flash Crash, Treasury Yield Spike",
+      "tagsEn": "MORNING BRIEF · DEC 12 · VIX SPIKE · CRYPTO CRASH · YIELD SURGE",
+      "weekdayZh": "周六",
+      "weekdayEn": "Sat",
+      "links": {
+        "zh": "20261212-zh.html",
+        "en": "20261212-en.html"
+      },
+      "file": "20261212.html"
     }
   ]
 }
