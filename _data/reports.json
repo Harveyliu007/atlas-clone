@@ -2549,6 +2549,21 @@
         "en": "20261212-en.html"
       },
       "file": "20261212.html"
+    },
+    {
+      "dateISO": "2026-12-13",
+      "kind": "weekly",
+      "titleZh": "极端恐慌中的流动性再定价：鹰派美联储与AI融资焦虑共振",
+      "tagsZh": "WEEKLY BRIEF · DEC 13 · HAWKISH FED · AI FINANCING STRESS · EXTREME FEAR · CRYPTO LIQUIDATION",
+      "titleEn": "Liquidity Repricing in Extreme Fear: Hawkish Fed Meets AI Financing Stress",
+      "tagsEn": "WEEKLY BRIEF · DEC 13 · HAWKISH FED · AI FINANCING STRESS · EXTREME FEAR · CRYPTO LIQUIDATION",
+      "weekdayZh": "周日",
+      "weekdayEn": "Sun",
+      "links": {
+        "zh": "weekly-20261213-zh.html",
+        "en": "weekly-20261213-en.html"
+      },
+      "file": "weekly-20261213.html"
     }
   ]
 }
