@@ -2579,6 +2579,21 @@
         "en": "20261215-evening-en.html"
       },
       "file": "20261215-evening.html"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "kind": "daily",
+      "titleZh": "流动性退潮 · 极端恐惧下的资产重定价",
+      "tagsZh": "MORNING BRIEF · DEC 15 · LIQUIDITY SHOCK · EXTREME FEAR · DEBASEMENT UNWIND",
+      "titleEn": "Liquidity Retreat: Asset Repricing Under Extreme Fear",
+      "tagsEn": "MORNING BRIEF · DEC 15 · LIQUIDITY SHOCK · EXTREME FEAR · DEBASEMENT UNWIND",
+      "weekdayZh": "周三",
+      "weekdayEn": "Wed",
+      "links": {
+        "zh": "20261216-zh.html",
+        "en": "20261216-en.html"
+      },
+      "file": "20261216.html"
     }
   ]
 }
