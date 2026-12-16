@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atlas Daily Reference: Cross-Asset Repricing Under Extreme Fear</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  fontSize: { 'xs': ['0.875rem', { lineHeight: '1.4' }], 'sm': ['1rem', { lineHeight: '1.6' }], 'base': ['1.125rem', { lineHeight: '1.7' }], 'lg': ['1.375rem', { lineHeight: '1.5' }], 'xl': ['1.5rem', { lineHeight: '1.4' }], '2xl': ['1.75rem', { lineHeight: '1.3' }], '3xl': ['2rem', { lineHeight: '1.3' }] },
+  maxWidth: { '4xl': '80rem', '5xl': '80rem', '6xl': '80rem', '7xl': '80rem' },
+} } }
+</script>
+<style>html { font-size: 15px !important; }
+body { font-size: 0.9375rem !important; line-height: 1.5 !important; overflow-x: hidden !important; }
+.max-w-7xl, .max-w-6xl, .max-w-5xl, .max-w-4xl { max-width: 100% !important; padding-left: 12px !important; padding-right: 12px !important; }
+.max-w-3xl, .max-w-2xl { max-width: 100% !important; }
+.text-xs { font-size: 0.6875rem !important; line-height: 1.3 !important; }
+.text-sm { font-size: 0.8125rem !important; line-height: 1.4 !important; }
+.text-base { font-size: 0.9375rem !important; line-height: 1.5 !important; }
+.text-lg { font-size: 1.0625rem !important; line-height: 1.4 !important; }
+.text-xl { font-size: 1.25rem !important; line-height: 1.3 !important; }
+.text-2xl { font-size: 1.4375rem !important; line-height: 1.2 !important; }
+.text-3xl { font-size: 1.625rem !important; line-height: 1.2 !important; }
+td { font-size: 0.8125rem !important; padding: 5px 7px !important; line-height: 1.3 !important; }
+th { font-size: 0.6875rem !important; padding: 5px 7px !important; }
+.tag { font-size: 0.6875rem !important; padding: 2px 6px !important; }
+.scenario-badge { font-size: 0.75rem !important; padding: 3px 8px !important; }
+.text-slate-400 { color: #94a3b8 !important; }
+.text-slate-500 { color: #94a3b8 !important; }
+.text-slate-600 { color: #64748b !important; }
+* { word-break: break-word; overflow-wrap: break-word; }
+.card, .card-danger, .card-gold, .card-blue, .card-green, .card-purple, .card-red, .card-yellow { padding: 10px !important; border-radius: 8px !important; }
+.section-divider { margin: 1rem 0 !important; }
+.progress-bar { height: 4px !important; }
+@media (min-width: 768px) {
+  html { font-size: 18px !important; }
+  body { font-size: 1.125rem !important; line-height: 1.7 !important; }
+  .max-w-7xl, .max-w-6xl, .max-w-5xl, .max-w-4xl { max-width: 80rem !important; padding-left: 0 !important; padding-right: 0 !important; }
+  .max-w-3xl { max-width: 72rem !important; }
+  .max-w-2xl { max-width: 64rem !important; }
+  .text-xs { font-size: 0.875rem !important; line-height: 1.4 !important; }
+  .text-sm { font-size: 1rem !important; line-height: 1.6 !important; }
+  .text-base { font-size: 1.125rem !important; line-height: 1.7 !important; }
+  .text-lg { font-size: 1.375rem !important; line-height: 1.5 !important; }
+  .text-xl { font-size: 1.5rem !important; line-height: 1.4 !important; }
+  .text-2xl { font-size: 1.75rem !important; line-height: 1.3 !important; }
+  .text-3xl { font-size: 2rem !important; line-height: 1.3 !important; }
+  td { font-size: 0.875rem !important; padding: 6px 10px !important; }
+  th { font-size: 0.75rem !important; padding: 6px 10px !important; }
+  .tag { font-size: 0.75rem !important; padding: 2px 8px !important; }
+  .scenario-badge { font-size: 0.875rem !important; padding: 4px 10px !important; }
+}
+@media (max-width: 767px) {
+  .overflow-x-auto { overflow-x: auto !important; -webkit-overflow-scrolling: touch; }
+  .overflow-x-auto table { min-width: 420px; }
+}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background-color: #030712; color: #f9fafb; }
+.hero-gradient { background: radial-gradient(ellipse at top, rgba(16, 185, 129, 0.15) 0%, rgba(3, 7, 18, 1) 70%); }
+.card-gradient { background: linear-gradient(135deg, rgba(30,41,59,0.8), rgba(15,23,42,0.9)); }
+.card-red { background: rgba(239,68,68,0.08); }
+.card-gold { background: rgba(234,179,8,0.08); }
+.card-blue { background: rgba(59,130,246,0.08); }
+.card-green { background: rgba(34,197,94,0.08); }
+.card-purple { background: rgba(168,85,247,0.08); }
+.signal-buy { background: rgba(34,197,94,0.08); border: 1px solid rgba(34,197,94,0.3); }
+.signal-sell { background: rgba(239,68,68,0.08); border: 1px solid rgba(239,68,68,0.3); }
+.signal-watch { background: rgba(234,179,8,0.08); border: 1px solid rgba(234,179,8,0.3); }
+.signal-hedge { background: rgba(168,85,247,0.08); border: 1px solid rgba(168,85,247,0.3); }
+.progress-bar { border-radius: 2px; overflow: hidden; background: rgba(255,255,255,0.1); }
+.progress-fill { height: 100%; border-radius: 2px; }
+@keyframes pulse-dot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(0.8); } }
+.live-dot { animation: pulse-dot 2s infinite ease-in-out; }</style>
+</head>
+<body class="min-h-screen" style="background-color:#030712;color:#f9fafb;">
+<nav class="border-b border-white/5 bg-black/50 backdrop-blur-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <span class="text-xl font-black text-white">ATLAS.</span>
+      <span class="hidden md:inline-block px-2 py-0.5 rounded-full bg-white/10 text-sm font-semibold tracking-widest uppercase text-gray-300 border border-white/10">World Live</span>
+    </div>
+    <div class="flex items-center gap-4 text-sm font-medium text-gray-400">
+      <a href="./" class="hover:text-white transition-colors">🏠 Home</a>
+      <a href="./archive.html" class="hover:text-white transition-colors">📚 Archive</a>
+      <div class="hidden sm:flex items-center">
+        <span class="inline-block w-2 h-2 rounded-full bg-green-500 live-dot mr-2"></span>
+        <span>Engine Live</span>
+      </div>
+    </div>
+  </div>
+</nav>
+<main class="max-w-5xl mx-auto px-4 py-8 relative">
+<div class="card-gradient rounded-xl p-4 mb-6 border border-white/10">
+<div class="flex flex-wrap gap-3 text-sm">
+<div class="flex items-center gap-2"><span class="text-slate-400">SPY</span> <span class="text-white font-bold">688.57</span> <span class="text-green-400">1.15</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">QQQ</span> <span class="text-white font-bold">626.53</span> <span class="text-green-400">2.62</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">DIA</span> <span class="text-white font-bold">477.56</span> <span class="text-red-400">-1.57</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">^VIX</span> <span class="text-white font-bold">24.35</span> <span class="text-green-400">47.75</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">^TNX</span> <span class="text-white font-bold">4.839</span> <span class="text-green-400">15.71</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">DX-Y.NYB</span> <span class="text-white font-bold">106.273</span> <span class="text-green-400">8.28</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">GC=F</span> <span class="text-white font-bold">3681.1</span> <span class="text-red-400">-15.03</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">CL=F</span> <span class="text-white font-bold">76.5</span> <span class="text-green-400">38.41</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">BTC-USD</span> <span class="text-white font-bold">43599.15</span> <span class="text-red-400">-50.37</span></div>
+<div class="flex items-center gap-2"><span class="text-slate-400">FEAR_GREED</span> <span class="text-white font-bold">6</span> <span class="text-red-400">0</span></div>
+</div>
+</div>
+<div class="mb-6">
+<h1 class="text-3xl font-black text-white mb-2">☀️ Atlas Daily Reference: Cross-Asset Repricing Under Extreme Fear · December 16, 2026</h1>
+<p class="text-slate-400 text-sm"> · Generated 2026/12/16 09:23:05</p>
+</div>
+<div class="card-red rounded-xl p-5 mb-6 border border-red-500/40">
+<h2 class="text-xl font-bold text-red-400 mb-3">🚨 Red Alerts</h2>
+<div class="space-y-3">
+<div class="flex gap-3"><span class="tag bg-red-500/20 text-red-300 text-xs shrink-0">CRYPTO LIQUIDATION</span><div><p class="text-white font-semibold">比特币单日腰斩，以太坊跌逾五成，加密市场流动性危机</p><p class="text-slate-400 text-sm mt-1">BTC-USD报43,599.15美元，单日下跌50.37%；ETH-USD报1,357美元，单日下跌54.22%。恐惧贪婪指数降至6（极度恐惧）。加密资产与风险资产同步去杠杆，需警惕跨市场保证金压力传导。</p><p class="text-slate-500 text-xs mt-1">Yahoo Finance quotes; Fear &amp; Greed Index</p></div></div>
+<div class="flex gap-3"><span class="tag bg-red-500/20 text-red-300 text-xs shrink-0">AI HARDWARE SHOCK</span><div><p class="text-white font-semibold">英伟达市值较10月高点腰斩，AI硬件交易面临重估</p><p class="text-slate-400 text-sm mt-1">据英国《金融时报》报道，英伟达股价较10月纪录高位已下跌约一半，市值蒸发约2.9万亿美元，市场对AI硬件贸易及美中竞争的担忧升温。同期CNBC报道称，英伟达CEO黄仁勋向国会披露更多涉外关系，引发治理与合规关注。</p><p class="text-slate-500 text-xs mt-1">Financial Times; CNBC</p></div></div>
+<div class="flex gap-3"><span class="tag bg-orange-500/20 text-orange-300 text-xs shrink-0">RATES &amp; DOLLAR SPIKE</span><div><p class="text-white font-semibold">美元指数单日跳升8.28%，10年期美债收益率升至4.839%</p><p class="text-slate-400 text-sm mt-1">美元指数报106.273，单日上涨8.28%，RSI达80；10年期美债收益率报4.839%，单日上行15.71%。纽约联储主席威廉姆斯（CNBC）表示仍需继续加息，并提及AI对通胀的影响。强美元与高利率组合对风险资产估值构成压力。</p><p class="text-slate-500 text-xs mt-1">Yahoo Finance quotes; CNBC</p></div></div>
+</div>
+</div>
+<div class="section-divider"></div>
+<h2 class="text-2xl font-black text-white mb-4 flex items-center gap-2">📰 Part 1 · Global Events</h2>
+<div class="space-y-3">
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">01</span><div><h3 class="font-bold text-white">特朗普称愿向中国出口更多芯片，新华社报道</h3><p class="text-slate-400 text-sm mt-1">据CNBC援引新华社报道，特朗普与习近平同意在芯片领域合作，但未具体说明产品范围或美国出口规则是否调整。该消息推动NVDA、AVGO、MU、AMD隔夜跳涨（Bing News/Yahoo Finance）。</p><p class="text-slate-500 text-xs mt-1">CNBC; Xinhua; Bing News/Yahoo Finance</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">02</span><div><h3 class="font-bold text-white">中国确认特朗普与习近平同意在芯片领域“合作”</h3><p class="text-slate-400 text-sm mt-1">据英国《金融时报》报道，中国官方媒体称特朗普提出出口更多半导体，尽管英伟达丑闻受到审查。美中科技博弈的下一步焦点转向机器人等潜在瓶颈，NYT指出美国有芯片但中国控制机器人。</p><p class="text-slate-500 text-xs mt-1">Financial Times; NYT</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">03</span><div><h3 class="font-bold text-white">英伟达市值较10月高点蒸发约2.9万亿美元</h3><p class="text-slate-400 text-sm mt-1">据英国《金融时报》报道，英伟达股价较10月纪录高位已下跌约一半，市值损失约2.9万亿美元，市场担忧AI硬件贸易及美中竞争。BofA 2027年首选五股名单未纳入英伟达，美光入选（Bing News/Yahoo Finance）。</p><p class="text-slate-500 text-xs mt-1">Financial Times; Bing News/Yahoo Finance</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">04</span><div><h3 class="font-bold text-white">纽约联储威廉姆斯：仍需继续加息，并提及AI影响</h3><p class="text-slate-400 text-sm mt-1">据CNBC报道，纽约联储主席威廉姆斯表示对通胀继续下行有信心，但认为央行需要继续加息，并提及AI对经济的影响。此番表态与美元指数单日跳升8.28%、10年期美债收益率升至4.839%同步。</p><p class="text-slate-500 text-xs mt-1">CNBC</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">05</span><div><h3 class="font-bold text-white">美债收益率在零售销售数据前持稳，股市抛售推动债券需求</h3><p class="text-slate-400 text-sm mt-1">据CNBC报道，美债收益率周三持平，此前已连续两日下跌，股市抛售推动债券需求。10年期美债收益率报4.839%（Yahoo Finance），市场等待零售销售数据以评估加息路径。</p><p class="text-slate-500 text-xs mt-1">CNBC; Yahoo Finance</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">06</span><div><h3 class="font-bold text-white">投资者寻找受益于2027年降息的债券</h3><p class="text-slate-400 text-sm mt-1">据英国《金融时报》报道，澳大利亚和挪威债券上涨，交易员寻找受今年借贷成本上升冲击的经济体。市场在强美元与高利率环境下，开始提前布局2027年降息交易。</p><p class="text-slate-500 text-xs mt-1">Financial Times</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">07</span><div><h3 class="font-bold text-white">日本11月出口增长11.5%，大幅不及预期</h3><p class="text-slate-400 text-sm mt-1">据CNBC报道，日本11月出口增速为2月以来最慢，仅增长11.5%，不及市场预期；进口则超出预期。日经225指数报58,033.11，单日上涨17.52%（Yahoo Finance），但5日仍下跌3.3%。</p><p class="text-slate-500 text-xs mt-1">CNBC; Yahoo Finance</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">08</span><div><h3 class="font-bold text-white">特朗普称普京想达成协议，但泽连斯基可能不想</h3><p class="text-slate-400 text-sm mt-1">据CNBC报道，特朗普在佛罗里达G20峰会后表示，他对普京和泽连斯基的判断是“直觉”，并承认可能出错。FT报道称美国在G20峰会上冷落乌克兰，盟友不满。</p><p class="text-slate-500 text-xs mt-1">CNBC; Financial Times</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">09</span><div><h3 class="font-bold text-white">G20峰会：特朗普攻击泽连斯基，美国官员拥抱俄外长</h3><p class="text-slate-400 text-sm mt-1">据英国《金融时报》报道，华盛顿的盟友在G20峰会上感到愤怒，特朗普攻击泽连斯基，美国官员拥抱俄罗斯外长。地缘政治不确定性叠加能源价格波动，WTI原油单日上涨38.41%至76.5美元（Yahoo Finance）。</p><p class="text-slate-500 text-xs mt-1">Financial Times; Yahoo Finance</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><div class="flex items-start gap-3"><span class="text-2xl font-black text-green-500/40 shrink-0">10</span><div><h3 class="font-bold text-white">SEC给予WisdomTree代币化核心美股ETF“无异议”函</h3><p class="text-slate-400 text-sm mt-1">据CNBC报道，SEC告知WisdomTree可推进核心美股指数ETF的代币化，无需担心执法行动。Coinbase同日面向美国客户推出55只股票的永续期货（CNBC），传统金融与加密市场融合加速。</p><p class="text-slate-500 text-xs mt-1">CNBC</p></div></div></div>
+</div>
+<div class="section-divider"></div>
+<h2 class="text-2xl font-black text-white mb-4 flex items-center gap-2">🌡️ Part 2 · Social Sentiment</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
+<div class="card-gradient rounded-xl p-4 border border-white/10"><h3 class="font-bold text-white mb-2">X / Twitter</h3><div class="text-3xl font-black mb-1">12<span class="text-lg text-slate-400">/100</span></div><div class="progress-bar mb-2"><div class="progress-fill" style="width:12%;background:#ef4444;"></div></div><p class="text-slate-400 text-xs">Heat: 极度恐慌</p><ul class="space-y-1 mt-3 text-xs text-slate-400"><li>• BTC单日腰斩引发加密社区恐慌性抛售讨论</li><li>• 英伟达市值腰斩成为AI交易信仰动摇的核心话题</li><li>• 美元指数跳升与美债收益率上行被广泛解读为流动性收紧</li></ul></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><h3 class="font-bold text-white mb-2">Reddit / WallStreetBets</h3><div class="text-3xl font-black mb-1">18<span class="text-lg text-slate-400">/100</span></div><div class="progress-bar mb-2"><div class="progress-fill" style="width:18%;background:#ef4444;"></div></div><p class="text-slate-400 text-xs">Heat: 恐慌</p><ul class="space-y-1 mt-3 text-xs text-slate-400"><li>• 散户讨论集中于保证金追缴与加密杠杆清算</li><li>• 对VIX单日飙升47.75%的尾部对冲需求上升</li><li>• 部分用户关注芯片出口消息带来的NVDA反弹机会</li></ul></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><h3 class="font-bold text-white mb-2">雪球 / 中文社区</h3><div class="text-3xl font-black mb-1">35<span class="text-lg text-slate-400">/100</span></div><div class="progress-bar mb-2"><div class="progress-fill" style="width:35%;background:#ef4444;"></div></div><p class="text-slate-400 text-xs">Heat: 谨慎偏空</p><ul class="space-y-1 mt-3 text-xs text-slate-400"><li>• 上证指数单日下跌5.3%引发A股调整讨论</li><li>• 恒生指数单日下跌12.99%成为跨境资金流出焦点</li><li>• 芯片合作消息被解读为结构性利好但情绪谨慎</li></ul></div>
+</div>
+<div class="card-gradient rounded-xl p-4 border border-white/10 mb-4"><h3 class="font-bold text-white mb-2">📊 Retail vs Institutional</h3><div class="grid grid-cols-2 gap-4"><div><p class="text-green-400 font-semibold text-sm mb-1">Retail</p><p class="text-slate-400 text-xs">15</p></div><div><p class="text-orange-400 font-semibold text-sm mb-1">Institutional</p><p class="text-slate-400 text-xs">32</p></div></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10"><h3 class="font-bold text-white mb-2">🔑 Key Terms</h3><div class="flex flex-wrap gap-2"><span class="tag bg-yellow-500/20 text-yellow-300">极度恐惧</span><span class="tag bg-yellow-500/20 text-yellow-300">比特币腰斩</span><span class="tag bg-yellow-500/20 text-yellow-300">英伟达腰斩</span><span class="tag bg-yellow-500/20 text-yellow-300">美元指数跳升</span><span class="tag bg-yellow-500/20 text-yellow-300">美债收益率</span><span class="tag bg-yellow-500/20 text-yellow-300">芯片出口</span><span class="tag bg-yellow-500/20 text-yellow-300">AI硬件重估</span><span class="tag bg-yellow-500/20 text-yellow-300">保证金清算</span></div></div>
+<div class="section-divider"></div>
+<h2 class="text-2xl font-black text-white mb-4 flex items-center gap-2">📡 Part 3 · Master Radar · Consensus Scan</h2>
+<p class="text-slate-400 text-sm mb-4">Framework simulation across 50 master investors with live market data. Intelligence only — no trade advice.</p>
+<div class="overflow-x-auto mb-6"><table class="w-full text-sm border-collapse"><thead><tr class="text-slate-400 border-b border-white/10"><th class="text-left py-2 px-2">Asset</th><th class="text-right py-2 px-2">Price</th><th class="text-left py-2 px-2">🐂 Bulls</th><th class="text-left py-2 px-2">🐻 Bears</th><th class="text-center py-2 px-2">Consensus</th></tr></thead><tbody>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">标普500</td><td class="text-right text-white font-bold">6893.46 </td><td class="text-green-400">Warren Buffett, Peter Lynch</td><td class="text-red-400">Jeremy Grantham, Robert Shiller, Nassim Taleb</td><td class="text-center">40 <span class="text-xs text-slate-400">偏空</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">纳指100</td><td class="text-right text-white font-bold">23106.428 </td><td class="text-green-400">Cathie Wood, Bill Miller</td><td class="text-red-400">Michael Burry, David Einhorn, Jeremy Grantham</td><td class="text-center">40 <span class="text-xs text-slate-400">偏空</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">道指</td><td class="text-right text-white font-bold">47713.51 </td><td class="text-green-400">Warren Buffett, John Bogle</td><td class="text-red-400">Robert Shiller, Gary Shilling</td><td class="text-center">50 <span class="text-xs text-slate-400">中性</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">日经</td><td class="text-right text-white font-bold">58033.11 </td><td class="text-green-400">Ken Fisher, Bill Miller</td><td class="text-red-400">Jim Rogers, Gary Shilling</td><td class="text-center">50 <span class="text-xs text-slate-400">中性</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">恒生</td><td class="text-right text-white font-bold">21956.81 </td><td class="text-green-400">Jim Rogers</td><td class="text-red-400">Ray Dalio, George Soros, Kyle Bass</td><td class="text-center">25 <span class="text-xs text-slate-400">看空</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">上证</td><td class="text-right text-white font-bold">3622.139 </td><td class="text-green-400">Jim Rogers, Ray Dalio</td><td class="text-red-400">Kyle Bass, George Soros</td><td class="text-center">50 <span class="text-xs text-slate-400">中性</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">10Y美债</td><td class="text-right text-white font-bold">4.839 </td><td class="text-green-400">Bill Gross, Jeffrey Gundlach</td><td class="text-red-400">Bill Ackman, Stanley Druckenmiller</td><td class="text-center">50 <span class="text-xs text-slate-400">中性</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">美元指数</td><td class="text-right text-white font-bold">106.273 </td><td class="text-green-400">Stanley Druckenmiller, Paul Singer</td><td class="text-red-400">Ray Dalio, Jim Rogers</td><td class="text-center">50 <span class="text-xs text-slate-400">中性</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">欧元</td><td class="text-right text-white font-bold">1.0714 </td><td class="text-green-400">Ray Dalio</td><td class="text-red-400">George Soros, Stanley Druckenmiller</td><td class="text-center">33 <span class="text-xs text-slate-400">偏空</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">黄金</td><td class="text-right text-white font-bold">3681.1 </td><td class="text-green-400">Ray Dalio, Paul Singer, Nassim Taleb</td><td class="text-red-400">Warren Buffett, Jim Rogers</td><td class="text-center">60 <span class="text-xs text-slate-400">偏多</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">WTI</td><td class="text-right text-white font-bold">76.5 </td><td class="text-green-400">Paul Tudor Jones, Jim Rogers</td><td class="text-red-400">Gary Shilling</td><td class="text-center">67 <span class="text-xs text-slate-400">偏多</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">铜</td><td class="text-right text-white font-bold">5.2995 </td><td class="text-green-400">Jim Rogers, Ray Dalio</td><td class="text-red-400">Gary Shilling, Jeremy Grantham</td><td class="text-center">50 <span class="text-xs text-slate-400">中性</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">BTC</td><td class="text-right text-white font-bold">43599.15 </td><td class="text-green-400">Michael Saylor</td><td class="text-red-400">Warren Buffett, Nassim Taleb, Ray Dalio</td><td class="text-center">25 <span class="text-xs text-slate-400">看空</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">ETH</td><td class="text-right text-white font-bold">1357 </td><td class="text-green-400">Cathie Wood</td><td class="text-red-400">Warren Buffett, Nassim Taleb, Ray Dalio</td><td class="text-center">25 <span class="text-xs text-slate-400">看空</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">VIX</td><td class="text-right text-white font-bold">24.35 </td><td class="text-green-400">Nassim Taleb, Paul Tudor Jones</td><td class="text-red-400">Warren Buffett, John Bogle</td><td class="text-center">50 <span class="text-xs text-slate-400">中性</span></td></tr>
+</tbody></table></div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="card-gradient rounded-xl p-4 border border-red-500/30"><h3 class="font-bold text-red-400 mb-2">📉 标普500</h3><div class="space-y-2 text-sm"><p class="text-slate-300"><span class="text-red-400 font-semibold">Jeremy Grantham: </span>估值与AI叙事仍处高位，均值回归风险未释放完毕</p><p class="text-slate-300"><span class="text-red-400 font-semibold">Warren Buffett: </span>恐慌抛售中优质资产逐步进入合理区间，但需耐心等待</p></div></div>
+<div class="card-gradient rounded-xl p-4 border border-green-500/30"><h3 class="font-bold text-green-400 mb-2">🥇 黄金</h3><div class="space-y-2 text-sm"><p class="text-slate-300"><span class="text-green-400 font-semibold">Ray Dalio: </span>强美元与高利率短期压制金价，但债务与地缘风险支撑配置价值</p><p class="text-slate-300"><span class="text-green-400 font-semibold">Paul Singer: </span>黄金单日大跌15%提供逢低建仓机会，尾部风险对冲需求仍在</p></div></div>
+<div class="card-gradient rounded-xl p-4 border border-red-500/30"><h3 class="font-bold text-red-400 mb-2">₿ BTC</h3><div class="space-y-2 text-sm"><p class="text-slate-300"><span class="text-red-400 font-semibold">Nassim Taleb: </span>高杠杆与流动性错配导致单日腰斩，尾部风险充分暴露</p><p class="text-slate-300"><span class="text-red-400 font-semibold">Warren Buffett: </span>不产生现金流的资产在流动性冲击中首当其冲，保持回避</p></div></div>
+</div>
+<div class="section-divider"></div>
+<h2 class="text-2xl font-black text-white mb-4 flex items-center gap-2">⚡ Part 4 · Master Signal Desk</h2>
+<p class="text-slate-400 text-sm mb-4">Top-consensus signals from the matrix. Simulation only — not investment advice.</p>
+<div class="signal-hedge rounded-xl p-5 mb-4"><div class="flex items-center justify-between mb-3"><div class="flex items-center gap-2"><span class="tag bg-purple-500/30 text-purple-300 text-sm font-bold">HEDGE</span><h3 class="font-bold text-white text-lg">⚡ VIX</h3></div><span class="text-2xl font-black text-green-400">72<span class="text-sm text-slate-400">/100</span></span></div><div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-4 text-sm"><div><span class="text-slate-400 text-xs">Entry</span><p class="text-white font-bold">24.35</p></div><div><span class="text-slate-400 text-xs">Target T1</span><p class="text-green-400 font-bold">28</p></div><div><span class="text-slate-400 text-xs">Target T2</span><p class="text-green-400 font-bold">32</p></div><div><span class="text-slate-400 text-xs">Stop</span><p class="text-red-400 font-bold">20.5</p></div></div><div class="grid grid-cols-2 md:grid-cols-3 gap-2 text-xs mb-3"><div><span class="text-slate-400">Horizon</span> <span class="text-white">2-4周</span></div><div><span class="text-slate-400">Attribution</span> <span class="text-white">Nassim Taleb,Paul Tudor Jones</span></div><div><span class="text-slate-400">Consensus</span> <span class="text-green-400">尾部对冲框架：在极端恐慌与流动性收紧期保留凸性保护</span></div></div><div class="space-y-2 text-sm"><p class="text-slate-300"><span class="text-green-400 font-semibold">🧠 Logic: </span>VIX单日飙升47.75%至24.35，美元指数跳升8.28%，10年期美债收益率升至4.839%，跨资产波动率共振上行。恐惧贪婪指数6（极度恐惧）显示风险偏好脆弱，尾部对冲成本相对收益仍具吸引力。</p><p class="text-slate-300"><span class="text-orange-400 font-semibold">⚡ Debate: </span>若芯片出口合作消息持续发酵，风险资产反弹可能快速压缩波动率；但加密市场腰斩与AI硬件重估的传导风险尚未出清。</p><p class="text-slate-300"><span class="text-blue-400 font-semibold">🎯 Trigger: </span>VIX回落至20以下且美元指数回落至104下方时减仓；若VIX突破30则滚动止盈。</p></div></div>
+<div class="signal-buy rounded-xl p-5 mb-4"><div class="flex items-center justify-between mb-3"><div class="flex items-center gap-2"><span class="tag bg-green-500/30 text-green-300 text-sm font-bold">LONG</span><h3 class="font-bold text-white text-lg">🥇 黄金</h3></div><span class="text-2xl font-black text-green-400">65<span class="text-sm text-slate-400">/100</span></span></div><div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-4 text-sm"><div><span class="text-slate-400 text-xs">Entry</span><p class="text-white font-bold">3681.1</p></div><div><span class="text-slate-400 text-xs">Target T1</span><p class="text-green-400 font-bold">3950</p></div><div><span class="text-slate-400 text-xs">Target T2</span><p class="text-green-400 font-bold">4200</p></div><div><span class="text-slate-400 text-xs">Stop</span><p class="text-red-400 font-bold">3450</p></div></div><div class="grid grid-cols-2 md:grid-cols-3 gap-2 text-xs mb-3"><div><span class="text-slate-400">Horizon</span> <span class="text-white">1-3个月</span></div><div><span class="text-slate-400">Attribution</span> <span class="text-white">Ray Dalio,Paul Singer,Nassim Taleb</span></div><div><span class="text-slate-400">Consensus</span> <span class="text-green-400">债务与地缘风险对冲：强美元短期压制后的均值回归</span></div></div><div class="space-y-2 text-sm"><p class="text-slate-300"><span class="text-green-400 font-semibold">🧠 Logic: </span>黄金单日下跌15.03%至3681.1，RSI 63，强美元（106.273）与加息预期（威廉姆斯）构成短期压制。但G20地缘摩擦、美中科技博弈与加密市场去杠杆提升避险配置需求，黄金在组合中的尾部对冲价值上升。</p><p class="text-slate-300"><span class="text-orange-400 font-semibold">⚡ Debate: </span>若美联储继续加息且美元指数维持强势，金价可能进一步下探；实际利率上行是黄金最大的机会成本。</p><p class="text-slate-300"><span class="text-blue-400 font-semibold">🎯 Trigger: </span>美元指数回落至104下方或金价站稳3800后加仓；跌破3450止损。</p></div></div>
+<div class="signal-watch rounded-xl p-5 mb-4"><div class="flex items-center justify-between mb-3"><div class="flex items-center gap-2"><span class="tag bg-yellow-500/30 text-yellow-300 text-sm font-bold">WATCH</span><h3 class="font-bold text-white text-lg">💻 纳指100</h3></div><span class="text-2xl font-black text-green-400">58<span class="text-sm text-slate-400">/100</span></span></div><div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-4 text-sm"><div><span class="text-slate-400 text-xs">Entry</span><p class="text-white font-bold">23106.428</p></div><div><span class="text-slate-400 text-xs">Target T1</span><p class="text-green-400 font-bold">24500</p></div><div><span class="text-slate-400 text-xs">Target T2</span><p class="text-green-400 font-bold">26000</p></div><div><span class="text-slate-400 text-xs">Stop</span><p class="text-red-400 font-bold">21800</p></div></div><div class="grid grid-cols-2 md:grid-cols-3 gap-2 text-xs mb-3"><div><span class="text-slate-400">Horizon</span> <span class="text-white">1-2个月</span></div><div><span class="text-slate-400">Attribution</span> <span class="text-white">Cathie Wood,Bill Miller</span></div><div><span class="text-slate-400">Consensus</span> <span class="text-green-400">AI硬件重估后的观察窗口：等待芯片出口政策明朗</span></div></div><div class="space-y-2 text-sm"><p class="text-slate-300"><span class="text-green-400 font-semibold">🧠 Logic: </span>纳指100单日上涨0.21%至23106.428，但20日下跌7.27%，RSI 41。英伟达市值腰斩（FT）与芯片出口合作消息（CNBC/Xinhua）形成多空拉锯。QQQ单日上涨2.62%显示超跌反弹需求，但均线仍空头排列。</p><p class="text-slate-300"><span class="text-orange-400 font-semibold">⚡ Debate: </span>AI资本开支周期是否见顶存在分歧；BofA 2027年首选名单剔除英伟达（Bing News）暗示机构正在重新排序。</p><p class="text-slate-300"><span class="text-blue-400 font-semibold">🎯 Trigger: </span>纳指站稳20日均线且芯片出口细则落地后转为LONG；跌破21800则维持观望。</p></div></div>
+<div class="card-gradient rounded-xl p-4 border border-white/10 mb-6"><h3 class="font-bold text-white mb-2">💼 Position Summary</h3><div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-sm"><div class="flex items-center gap-2"><span class="tag bg-green-500/20 text-green-300">核心多仓</span><span class="text-white font-bold">40</span><span class="text-slate-400 text-xs">优质现金流资产与黄金逢低配置，控制单一AI硬件敞口</span></div><div class="flex items-center gap-2"><span class="tag bg-purple-500/20 text-purple-300">尾部对冲</span><span class="text-white font-bold">25</span><span class="text-slate-400 text-xs">VIX凸性保护与美债久期对冲，应对流动性收紧与地缘风险</span></div><div class="flex items-center gap-2"><span class="tag bg-blue-500/20 text-blue-300">现金</span><span class="text-white font-bold">35</span><span class="text-slate-400 text-xs">极端恐慌期保留弹药，等待跨资产再定价完成</span></div></div></div>
+<div class="section-divider"></div>
+<h2 class="text-2xl font-black text-white mb-4 flex items-center gap-2">🔮 Part 5 · Scenarios & Calendar</h2>
+<div class="card-gradient rounded-xl p-4 border border-white/10 mb-6"><h3 class="font-bold text-white mb-3">📅 Key Events This Week</h3><table class="w-full text-sm"><thead><tr class="text-slate-400 border-b border-white/10"><th class="text-left py-2 px-2">Date</th><th class="text-left py-2 px-2">Event</th><th class="text-left py-2 px-2">Time</th><th class="text-left py-2 px-2">Impact</th></tr></thead><tbody><tr class="border-b border-white/5"><td class="py-2 px-2 text-white">12月16日</td><td class="text-slate-300">美国零售销售数据</td><td class="text-slate-400">21:30</td><td><span class="tag bg-orange-500/20 text-orange-300">高</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">12月17日</td><td class="text-slate-300">美光科技财报</td><td class="text-slate-400">盘后</td><td><span class="tag bg-orange-500/20 text-orange-300">高</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">12月17日</td><td class="text-slate-300">美联储官员讲话（威廉姆斯等）</td><td class="text-slate-400">待定</td><td><span class="tag bg-yellow-500/20 text-yellow-300">中</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">12月18日</td><td class="text-slate-300">美国初请失业金人数</td><td class="text-slate-400">21:30</td><td><span class="tag bg-yellow-500/20 text-yellow-300">中</span></td></tr>
+<tr class="border-b border-white/5"><td class="py-2 px-2 text-white">12月19日</td><td class="text-slate-300">日本央行政策会议</td><td class="text-slate-400">待定</td><td><span class="tag bg-red-500/20 text-red-300">极高</span></td></tr>
+</tbody></table></div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6"><div class="card-green rounded-xl p-4 border border-green-500/30"><div class="flex items-center justify-between mb-2"><h3 class="font-bold text-green-400">🐂 Bull</h3><span class="scenario-badge bg-green-500/20 text-green-300">Prob 25</span></div><p class="text-slate-300 text-sm">芯片出口合作消息落地，风险资产超跌反弹，VIX回落至20下方，纳指收复20日均线</p></div><div class="card-blue rounded-xl p-4 border border-blue-500/30"><div class="flex items-center justify-between mb-2"><h3 class="font-bold text-blue-400">📊 Base</h3><span class="scenario-badge bg-blue-500/20 text-blue-300">Prob 50</span></div><p class="text-slate-300 text-sm">跨资产再定价延续，美元与美债收益率高位震荡，黄金与优质现金流资产相对抗跌，加密市场低位盘整</p></div><div class="card-red rounded-xl p-4 border border-red-500/30"><div class="flex items-center justify-between mb-2"><h3 class="font-bold text-red-400">🐻 Bear</h3><span class="scenario-badge bg-red-500/20 text-red-300">Prob 25</span></div><p class="text-slate-300 text-sm">流动性收紧与加密去杠杆传导至传统市场，标普跌破6800，VIX升破30，黄金失守3450</p></div></div>
+<div class="card-gradient rounded-xl p-5 border border-white/10 mb-6"><h3 class="font-bold text-white text-lg mb-3">⚖️ Core Judgment</h3><div class="space-y-2 text-sm text-slate-300"><p>今日跨资产定价的核心矛盾是流动性收紧与风险偏好崩塌的共振：美元指数单日跳升8.28%至106.273，10年期美债收益率升至4.839%，VIX飙升47.75%至24.35，恐惧贪婪指数降至6（极度恐惧）。加密市场单日腰斩（BTC -50.37%，ETH -54.22%）显示杠杆清算压力，需警惕向传统市场的保证金传导。</p><p>AI硬件交易正在经历重估：英伟达市值较10月高点蒸发约2.9万亿美元（FT），但特朗普与习近平同意在芯片领域合作的消息（CNBC/Xinhua）推动NVDA、AVGO、MU、AMD隔夜跳涨。政策不确定性高，纳指100维持观察而非追多。</p><p>黄金单日下跌15.03%至3681.1，强美元与加息预期（威廉姆斯）构成短期压制，但地缘摩擦（G20）与债务风险支撑其中期对冲价值。WTI单日上涨38.41%至76.5，反映地缘溢价与供应担忧，但RSI 31显示超买后的波动风险。</p><p>策略上维持防御：核心多仓40%聚焦优质现金流与黄金逢低配置，尾部对冲25%通过VIX与美债久期管理，现金35%保留弹药。等待零售销售数据与日本央行会议提供方向。</p><p><span class="text-green-400 font-semibold">Core Long: </span>黄金（逢低配置）、优质现金流资产</p><p><span class="text-red-400 font-semibold">Tactical Short: </span>高杠杆加密资产、AI硬件高估值敞口</p><p><span class="text-orange-400 font-semibold">Hedge: </span>VIX凸性保护、美债久期</p><p><span class="text-blue-400 font-semibold">Cash: </span>35%</p></div></div>
+<div class="text-center text-slate-500 text-xs py-4 border-t border-white/5">
+<p>⚠️ This report is auto-generated by an AI engine from public market data and news feeds. Master perspectives are framework simulations, not the masters' actual views. Intelligence only — not investment advice.</p>
+<p class="mt-2">Atlas World Live | Intelligence &amp; Signals · December 16, 2026 · <a href="./index.html" class="text-green-400 hover:text-green-300">Home</a> · <a href="./archive.html" class="text-green-400 hover:text-green-300">Archive</a></p>
+</div>
+</main>
+</body>
+</html>

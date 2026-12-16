@@ -2582,6 +2582,21 @@
     },
     {
       "dateISO": "2026-12-16",
+      "kind": "evening",
+      "titleZh": "Atlas 每日参考 · 12月16日 · 极端恐惧下的流动性冲击与政策对冲窗口",
+      "tagsZh": "EVENING BRIEF · DEC 16 · EXTREME FEAR · LIQUIDITY SHOCK · GOLD/CRYPTO CRASH · POLICY PUT",
+      "titleEn": "Atlas Daily Reference · Dec 16 · Liquidity Shock Under Extreme Fear and the Policy Put Window",
+      "tagsEn": "EVENING BRIEF · DEC 16 · EXTREME FEAR · LIQUIDITY SHOCK · GOLD/CRYPTO CRASH · POLICY PUT",
+      "weekdayZh": "周三",
+      "weekdayEn": "Wed",
+      "links": {
+        "zh": "20261216-evening.html",
+        "en": "20261216-evening-en.html"
+      },
+      "file": "20261216-evening.html"
+    },
+    {
+      "dateISO": "2026-12-16",
       "kind": "daily",
       "titleZh": "流动性退潮 · 极端恐惧下的资产重定价",
       "tagsZh": "MORNING BRIEF · DEC 15 · LIQUIDITY SHOCK · EXTREME FEAR · DEBASEMENT UNWIND",
