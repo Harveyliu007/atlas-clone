@@ -2609,6 +2609,21 @@
         "en": "20261216-en.html"
       },
       "file": "20261216.html"
+    },
+    {
+      "dateISO": "2026-12-17",
+      "kind": "evening",
+      "titleZh": "美元荒与AI信用裂缝：极端恐惧下的流动性挤压",
+      "tagsZh": "EVENING BRIEF · DEC 17 · USD SQUEEZE · AI CREDIT STRESS · EXTREME FEAR",
+      "titleEn": "Dollar Squeeze and AI Credit Cracks: Liquidity Stress Under Extreme Fear",
+      "tagsEn": "EVENING BRIEF · DEC 17 · USD SQUEEZE · AI CREDIT STRESS · EXTREME FEAR",
+      "weekdayZh": "周四",
+      "weekdayEn": "Thu",
+      "links": {
+        "zh": "20261217-evening.html",
+        "en": "20261217-evening-en.html"
+      },
+      "file": "20261217-evening.html"
     }
   ]
 }
