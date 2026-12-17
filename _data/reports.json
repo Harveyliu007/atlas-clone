@@ -2624,6 +2624,21 @@
         "en": "20261217-evening-en.html"
       },
       "file": "20261217-evening.html"
+    },
+    {
+      "dateISO": "2026-12-17",
+      "kind": "daily",
+      "titleZh": "极端恐惧下的流动性再定价：美元飙升、加密崩盘与AI信用裂痕",
+      "tagsZh": "MORNING BRIEF · DEC 17 · EXTREME FEAR · DOLLAR SURGE · CRYPTO CRASH · AI CREDIT STRESS",
+      "titleEn": "Liquidity Repricing Under Extreme Fear: Dollar Surge, Crypto Crash and AI Credit Cracks",
+      "tagsEn": "MORNING BRIEF · DEC 17 · EXTREME FEAR · DOLLAR SURGE · CRYPTO CRASH · AI CREDIT STRESS",
+      "weekdayZh": "周四",
+      "weekdayEn": "Thu",
+      "links": {
+        "zh": "20261217-zh.html",
+        "en": "20261217-en.html"
+      },
+      "file": "20261217.html"
     }
   ]
 }
