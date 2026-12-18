@@ -2669,6 +2669,21 @@
         "en": "20261218-en.html"
       },
       "file": "20261218.html"
+    },
+    {
+      "dateISO": "2026-12-19",
+      "kind": "evening",
+      "titleZh": "极端恐惧中的暴力反弹：长端利率5%与AI资本开支的拔河",
+      "tagsZh": "EVENING BRIEF · DEC 18 · EXTREME FEAR · 10Y 4.98% · OIL +44% · BTC -46% · AI CAPEX",
+      "titleEn": "Violent Rebound in Extreme Fear: The Tug of War Between 5% Long Rates and AI Capex",
+      "tagsEn": "EVENING BRIEF · DEC 18 · EXTREME FEAR · 10Y 4.98% · OIL +44% · BTC -46% · AI CAPEX",
+      "weekdayZh": "周六",
+      "weekdayEn": "Sat",
+      "links": {
+        "zh": "20261219-evening.html",
+        "en": "20261219-evening-en.html"
+      },
+      "file": "20261219-evening.html"
     }
   ]
 }
