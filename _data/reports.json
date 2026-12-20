@@ -2699,6 +2699,21 @@
         "en": "20261219-en.html"
       },
       "file": "20261219.html"
+    },
+    {
+      "dateISO": "2026-12-20",
+      "kind": "weekly",
+      "titleZh": "Atlas 每日参考：加息冲击波下的极端恐慌与跨资产重定价",
+      "tagsZh": "WEEKLY BRIEF · DEC 20 · FED HIKE · EXTREME FEAR · CROSS-ASSET REPRICING",
+      "titleEn": "Atlas Daily Reference: Extreme Fear and Cross-Asset Repricing Under Fed Hike Shock",
+      "tagsEn": "WEEKLY BRIEF · DEC 20 · FED HIKE · EXTREME FEAR · CROSS-ASSET REPRICING",
+      "weekdayZh": "周日",
+      "weekdayEn": "Sun",
+      "links": {
+        "zh": "weekly-20261220-zh.html",
+        "en": "weekly-20261220-en.html"
+      },
+      "file": "weekly-20261220.html"
     }
   ]
 }
