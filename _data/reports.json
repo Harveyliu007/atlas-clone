@@ -2714,6 +2714,21 @@
         "en": "weekly-20261220-en.html"
       },
       "file": "weekly-20261220.html"
+    },
+    {
+      "dateISO": "2026-12-22",
+      "kind": "evening",
+      "titleZh": "Atlas 每日参考：长端5%与加密闪崩，极端恐惧下的跨资产再定价",
+      "tagsZh": "EVENING BRIEF · Dec 22 · 10Y 5% · CRYPTO CRASH · EXTREME FEAR · AI EXPORT CONTROLS",
+      "titleEn": "Atlas Daily Reference: 10Y at 5% and Crypto Flash Crash — Cross-Asset Repricing in Extreme Fear",
+      "tagsEn": "EVENING BRIEF · Dec 22 · 10Y 5% · CRYPTO CRASH · EXTREME FEAR · AI EXPORT CONTROLS",
+      "weekdayZh": "周二",
+      "weekdayEn": "Tue",
+      "links": {
+        "zh": "20261222-evening.html",
+        "en": "20261222-evening-en.html"
+      },
+      "file": "20261222-evening.html"
     }
   ]
 }
