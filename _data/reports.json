@@ -2729,6 +2729,21 @@
         "en": "20261222-evening-en.html"
       },
       "file": "20261222-evening.html"
+    },
+    {
+      "dateISO": "2026-12-22",
+      "kind": "daily",
+      "titleZh": "流动性断裂与地缘溢价：VIX单日跳升、10Y破5%、BTC腰斩",
+      "tagsZh": "MORNING BRIEF · DEC 22 · LIQUIDITY BREAK · HORMUZ RISK · DEBASEMENT TRADE",
+      "titleEn": "Liquidity Fracture and Geopolitical Premium: VIX Jumps, 10Y Breaches 5%, BTC Halves",
+      "tagsEn": "MORNING BRIEF · DEC 22 · LIQUIDITY BREAK · HORMUZ RISK · DEBASEMENT TRADE",
+      "weekdayZh": "周二",
+      "weekdayEn": "Tue",
+      "links": {
+        "zh": "20261222-zh.html",
+        "en": "20261222-en.html"
+      },
+      "file": "20261222.html"
     }
   ]
 }
