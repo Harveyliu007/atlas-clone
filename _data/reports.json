@@ -2774,6 +2774,21 @@
         "en": "20261224-evening-en.html"
       },
       "file": "20261224-evening.html"
+    },
+    {
+      "dateISO": "2026-12-24",
+      "kind": "daily",
+      "titleZh": "十年期美债破5%与加密闪崩：极端恐慌下的结构撕裂",
+      "tagsZh": "MORNING BRIEF · DEC 24 · 10Y ABOVE 5% · CRYPTO CRASH · EXTREME FEAR",
+      "titleEn": "10Y Above 5% and Crypto Flash Crash: Structural Fracture Under Extreme Fear",
+      "tagsEn": "MORNING BRIEF · DEC 24 · 10Y ABOVE 5% · CRYPTO CRASH · EXTREME FEAR",
+      "weekdayZh": "周四",
+      "weekdayEn": "Thu",
+      "links": {
+        "zh": "20261224-zh.html",
+        "en": "20261224-en.html"
+      },
+      "file": "20261224.html"
     }
   ]
 }
