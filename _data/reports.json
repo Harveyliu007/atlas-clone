@@ -2789,6 +2789,21 @@
         "en": "20261224-en.html"
       },
       "file": "20261224.html"
+    },
+    {
+      "dateISO": "2026-12-25",
+      "kind": "evening",
+      "titleZh": "Atlas 每日参考：极端恐慌中的跨资产大断裂",
+      "tagsZh": "EVENING BRIEF · DEC 25 · EXTREME FEAR · CROSS-ASSET BREAKDOWN · PCE 3.8% · 10Y 5.03% · GOLD -19% · BTC -43%",
+      "titleEn": "Atlas Daily Reference: Cross-Asset Fracture Amid Extreme Fear",
+      "tagsEn": "EVENING BRIEF · DEC 25 · EXTREME FEAR · CROSS-ASSET BREAKDOWN · PCE 3.8% · 10Y 5.03% · GOLD -19% · BTC -43%",
+      "weekdayZh": "周五",
+      "weekdayEn": "Fri",
+      "links": {
+        "zh": "20261225-evening.html",
+        "en": "20261225-evening-en.html"
+      },
+      "file": "20261225-evening.html"
     }
   ]
 }
