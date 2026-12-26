@@ -2819,6 +2819,21 @@
         "en": "20261225-en.html"
       },
       "file": "20261225.html"
+    },
+    {
+      "dateISO": "2026-12-26",
+      "kind": "evening",
+      "titleZh": "Atlas 每日参考：利率冲击与亚洲闪崩，风险偏好极端撕裂",
+      "tagsZh": "EVENING BRIEF · DEC 26 · RATE SHOCK · ASIA FLASH CRASH · EXTREME FEAR",
+      "titleEn": "Atlas Daily Reference: Rate Shock and Asia Flash Crash, Risk Appetite Torn Apart",
+      "tagsEn": "EVENING BRIEF · DEC 26 · RATE SHOCK · ASIA FLASH CRASH · EXTREME FEAR",
+      "weekdayZh": "周六",
+      "weekdayEn": "Sat",
+      "links": {
+        "zh": "20261226-evening.html",
+        "en": "20261226-evening-en.html"
+      },
+      "file": "20261226-evening.html"
     }
   ]
 }
