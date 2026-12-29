@@ -2879,6 +2879,21 @@
         "en": "20261229-evening-en.html"
       },
       "file": "20261229-evening.html"
+    },
+    {
+      "dateISO": "2026-12-29",
+      "kind": "daily",
+      "titleZh": "跨资产大分裂：美股狂欢、亚洲崩盘与加密闪崩",
+      "tagsZh": "YEAR-END CROSS-ASSET SPLIT · US EQUITIES MELT-UP · ASIA CRASH · CRYPTO FLASH CRASH · HORMUZ RISK · 10Y 5%",
+      "titleEn": "Cross-Asset Fracture: US Melt-Up, Asia Crash, Crypto Flash Crash",
+      "tagsEn": "YEAR-END CROSS-ASSET SPLIT · US EQUITIES MELT-UP · ASIA CRASH · CRYPTO FLASH CRASH · HORMUZ RISK · 10Y 5%",
+      "weekdayZh": "周二",
+      "weekdayEn": "Tue",
+      "links": {
+        "zh": "20261229-zh.html",
+        "en": "20261229-en.html"
+      },
+      "file": "20261229.html"
     }
   ]
 }
