@@ -2864,6 +2864,21 @@
         "en": "weekly-20261227-en.html"
       },
       "file": "weekly-20261227.html"
+    },
+    {
+      "dateISO": "2026-12-29",
+      "kind": "evening",
+      "titleZh": "Atlas 每日参考：美债5%与古巴冲击下的极端恐惧",
+      "tagsZh": "EVENING BRIEF · Dec 29 · CUBA STRIKES · 10Y 5% · GOLD CRASH · CRYPTO LIQUIDATION",
+      "titleEn": "Atlas Daily Reference: Extreme Fear as 10Y Hits 5% and Cuba Strikes Rattle Markets",
+      "tagsEn": "EVENING BRIEF · Dec 29 · CUBA STRIKES · 10Y 5% · GOLD CRASH · CRYPTO LIQUIDATION",
+      "weekdayZh": "周二",
+      "weekdayEn": "Tue",
+      "links": {
+        "zh": "20261229-evening.html",
+        "en": "20261229-evening-en.html"
+      },
+      "file": "20261229-evening.html"
     }
   ]
 }
