@@ -2894,6 +2894,21 @@
         "en": "20261229-en.html"
       },
       "file": "20261229.html"
+    },
+    {
+      "dateISO": "2026-12-30",
+      "kind": "evening",
+      "titleZh": "Atlas 每日参考：极端恐慌下的跨资产错位与流动性重定价",
+      "tagsZh": "EVENING BRIEF · DEC 30 · EXTREME FEAR · RATES SHOCK · CRYPTO CRASH · GOLD LIQUIDATION",
+      "titleEn": "Atlas Daily Reference: Cross-Asset Dislocation and Liquidity Repricing Under Extreme Fear",
+      "tagsEn": "EVENING BRIEF · DEC 30 · EXTREME FEAR · RATES SHOCK · CRYPTO CRASH · GOLD LIQUIDATION",
+      "weekdayZh": "周三",
+      "weekdayEn": "Wed",
+      "links": {
+        "zh": "20261230-evening.html",
+        "en": "20261230-evening-en.html"
+      },
+      "file": "20261230-evening.html"
     }
   ]
 }
