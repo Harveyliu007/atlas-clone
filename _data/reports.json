@@ -2909,6 +2909,21 @@
         "en": "20261230-evening-en.html"
       },
       "file": "20261230-evening.html"
+    },
+    {
+      "dateISO": "2026-12-30",
+      "kind": "daily",
+      "titleZh": "通胀重定价日：长端利率破5%，加密与黄金遭强制去杠杆",
+      "tagsZh": "YEAR-END REPRICING · 10Y 5.06% · DXY 106.8 · BTC -45% · EXTREME FEAR 10",
+      "titleEn": "Inflation Repricing Day: Long-End Breaks 5%, Crypto and Gold Forced Deleveraging",
+      "tagsEn": "YEAR-END REPRICING · 10Y 5.06% · DXY 106.8 · BTC -45% · EXTREME FEAR 10",
+      "weekdayZh": "周三",
+      "weekdayEn": "Wed",
+      "links": {
+        "zh": "20261230-zh.html",
+        "en": "20261230-en.html"
+      },
+      "file": "20261230.html"
     }
   ]
 }
