@@ -2939,6 +2939,21 @@
         "en": "20261231-evening-en.html"
       },
       "file": "20261231-evening.html"
+    },
+    {
+      "dateISO": "2026-12-31",
+      "kind": "daily",
+      "titleZh": "跨年大分裂：美债破5%与亚太崩盘，加密闪崩40%",
+      "tagsZh": "YEAR-END SHOCK · 10Y ABOVE 5% · ASIA SELL-OFF · CRYPTO CRASH · GOLD -19%",
+      "titleEn": "Year-End Fracture: 10Y Above 5%, Asia Crashes, Crypto Flash-Crashes 40%",
+      "tagsEn": "YEAR-END SHOCK · 10Y ABOVE 5% · ASIA SELL-OFF · CRYPTO CRASH · GOLD -19%",
+      "weekdayZh": "周四",
+      "weekdayEn": "Thu",
+      "links": {
+        "zh": "20261231-zh.html",
+        "en": "20261231-en.html"
+      },
+      "file": "20261231.html"
     }
   ]
 }
