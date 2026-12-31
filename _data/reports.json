@@ -2924,6 +2924,21 @@
         "en": "20261230-en.html"
       },
       "file": "20261230.html"
+    },
+    {
+      "dateISO": "2026-12-31",
+      "kind": "evening",
+      "titleZh": "Atlas 每日参考：跨资产大撕裂——美债破5%、黄金崩塌、加密闪崩与亚洲股灾",
+      "tagsZh": "EVENING BRIEF · DEC 31 · 10Y 5.06% · GOLD -19.7% · BTC -41% · EXTREME FEAR 19",
+      "titleEn": "Atlas Daily Reference: Cross-Asset Fracture — 10Y Above 5%, Gold Collapse, Crypto Flash Crash, Asia Selloff",
+      "tagsEn": "EVENING BRIEF · DEC 31 · 10Y 5.06% · GOLD -19.7% · BTC -41% · EXTREME FEAR 19",
+      "weekdayZh": "周四",
+      "weekdayEn": "Thu",
+      "links": {
+        "zh": "20261231-evening.html",
+        "en": "20261231-evening-en.html"
+      },
+      "file": "20261231-evening.html"
     }
   ]
 }
