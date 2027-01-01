@@ -2954,6 +2954,21 @@
         "en": "20261231-en.html"
       },
       "file": "20261231.html"
+    },
+    {
+      "dateISO": "2027-01-01",
+      "kind": "evening",
+      "titleZh": "Atlas 每日参考：加息与地缘风暴交织，流动性退潮下的防御",
+      "tagsZh": "EVENING BRIEF · JAN 1 · RATE SHOCK · GEOPOLITICAL RISK · DEBASEMENT TRADE",
+      "titleEn": "Atlas Daily Reference: Rate Shock & Geopolitical Storm, Defense Under Liquidity Drain",
+      "tagsEn": "EVENING BRIEF · JAN 1 · RATE SHOCK · GEOPOLITICAL RISK · DEBASEMENT TRADE",
+      "weekdayZh": "周五",
+      "weekdayEn": "Fri",
+      "links": {
+        "zh": "20270101-evening.html",
+        "en": "20270101-evening-en.html"
+      },
+      "file": "20270101-evening.html"
     }
   ]
 }
