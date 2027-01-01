@@ -2969,6 +2969,21 @@
         "en": "20270101-evening-en.html"
       },
       "file": "20270101-evening.html"
+    },
+    {
+      "dateISO": "2027-01-01",
+      "kind": "daily",
+      "titleZh": "Atlas 每日参考：地缘与关税双冲击，跨资产波动率重定价",
+      "tagsZh": "MORNING BRIEF · JAN 1 · IRAN RISK · TARIFF SHOCK · CROSS-ASSET VOL",
+      "titleEn": "Atlas Daily Reference: Geopolitical & Tariff Double Shock Reprices Cross-Asset Volatility",
+      "tagsEn": "MORNING BRIEF · JAN 1 · IRAN RISK · TARIFF SHOCK · CROSS-ASSET VOL",
+      "weekdayZh": "周五",
+      "weekdayEn": "Fri",
+      "links": {
+        "zh": "20270101-zh.html",
+        "en": "20270101-en.html"
+      },
+      "file": "20270101.html"
     }
   ]
 }
