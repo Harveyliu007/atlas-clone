@@ -2999,6 +2999,21 @@
         "en": "20270102-evening-en.html"
       },
       "file": "20270102-evening.html"
+    },
+    {
+      "dateISO": "2027-01-02",
+      "kind": "daily",
+      "titleZh": "伊朗战火重燃叠加加息押注，极端恐惧下的跨资产重定价",
+      "tagsZh": "MORNING BRIEF · JAN 2 · IRAN WAR · RATE HIKE REPRICING · EXTREME FEAR",
+      "titleEn": "Iran War Reignites, Rate-Hike Bets Surge: Cross-Asset Repricing Under Extreme Fear",
+      "tagsEn": "MORNING BRIEF · JAN 2 · IRAN WAR · RATE HIKE REPRICING · EXTREME FEAR",
+      "weekdayZh": "周六",
+      "weekdayEn": "Sat",
+      "links": {
+        "zh": "20270102-zh.html",
+        "en": "20270102-en.html"
+      },
+      "file": "20270102.html"
     }
   ]
 }
